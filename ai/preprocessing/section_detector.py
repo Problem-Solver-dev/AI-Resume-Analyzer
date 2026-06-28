@@ -1,36 +1,75 @@
 import re
 
 SECTION_KEYWORDS = {
-    "skills": [
-        "skills",
-        "technical skills",
-        "core competencies",
-        "technologies"
+
+    "summary": [
+        "summary",
+        "professional summary",
+        "professional profile",
+        "executive profile",
+        "career overview",
+        "professional background",
+        "profiles"
     ],
 
-    "education": [
-        "education",
-        "academic background",
-        "qualifications"
+    "skills": [
+        "skills",
+        "qualifications",
+        "core strengths",
+        "key skills",
+        "language skills",
+        "technical summary",
+        "areas of expertise",
+        "skills highlights",
+        "skill highlights",
+        "summary of skills",
+        "skills and accomplishments"
     ],
 
     "experience": [
         "experience",
         "work experience",
         "professional experience",
-        "employment history"
+        "relevant experience",
+        "work history"
     ],
 
-    "projects": [
-        "projects",
-        "academic projects",
-        "personal projects"
+    "education": [
+        "education",
+        "academic background",
+        "educational background",
+        "education and training"
     ],
 
     "certifications": [
         "certifications",
-        "certificates",
-        "licenses"
+        "certifications and credentials"
+    ],
+
+    "accomplishments": [
+        "accomplishments",
+        "core accomplishments"
+    ],
+
+    "training": [
+        "training"
+    ],
+
+    "affiliations": [
+        "affiliations",
+        "professional affiliations"
+    ],
+
+    "personal_information": [
+        "personal information"
+    ],
+
+    "additional_information": [
+        "additional information"
+    ],
+
+    "interests": [
+        "interests"
     ]
 }
 
@@ -48,6 +87,7 @@ def detect_sections(text):
     for line in lines:
 
         clean_line = line.strip().lower()
+        clean_line = clean_line.replace(":", "").replace("-", " ")
 
         found = False
 
@@ -57,7 +97,8 @@ def detect_sections(text):
 
                 current_section = section_name
 
-                sections[current_section] = []
+                if current_section not in sections:
+                    sections[current_section] = []
 
                 found = True
 
