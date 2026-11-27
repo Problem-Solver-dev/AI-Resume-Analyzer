@@ -1,0 +1,8 @@
+{
+  "samples_total": 2483,
+  "samples_train": 1986,
+  "samples_test": 497,
+  "num_classes": 24,
+  "accuracy": 0.67,
+  "macro_f1": 0.6242
+}

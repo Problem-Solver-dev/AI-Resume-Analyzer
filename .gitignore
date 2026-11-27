@@ -9,11 +9,18 @@ venv/
 *.pth
 *.onnx
 
+# Processed Datasets
+ai/datasets/processed/resumes/*.jsonl
+
 # Jupyter
 .ipynb_checkpoints/
 
 # VS Code
 .vscode/
+
+# Scratch / Runner binaries
+tempCodeRunnerFile.*
+*.exe
 
 # Flutter
 frontend/.dart_tool/
