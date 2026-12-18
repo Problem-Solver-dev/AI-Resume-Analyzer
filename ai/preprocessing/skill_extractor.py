@@ -1,5 +1,11 @@
 import re
+from functools import lru_cache
+from pathlib import Path
 from typing import Iterable
+
+import joblib
+
+SKILL_MODEL_PATH = Path("ai/models/trained/skill_extractor_model.joblib")
 
 # Canonical skill names mapped to lowercase aliases/patterns.
 SKILL_TAXONOMY: dict[str, list[str]] = {
@@ -85,9 +91,16 @@ for canonical, aliases in SKILL_TAXONOMY.items():
     for alias in aliases:
         _ALIAS_TO_CANONICAL[alias.lower()] = canonical
         escaped = re.escape(alias)
-        # Use word-boundary-like guards that still work for C++, C#, .NET
         pattern = re.compile(rf"(?<![A-Za-z0-9_]){escaped}(?![A-Za-z0-9_])", re.IGNORECASE)
         _COMPILED_PATTERNS.append((canonical, pattern))
+
+
+@lru_cache(maxsize=1)
+def _load_skill_validator(model_path: str = str(SKILL_MODEL_PATH)):
+    path = Path(model_path)
+    if path.exists():
+        return joblib.load(path)
+    return None
 
 
 def normalize_skill(raw_skill: str) -> str:
@@ -99,18 +112,37 @@ def normalize_skill(raw_skill: str) -> str:
 
 
 def _extract_from_skills_section(lines: Iterable[str]) -> list[str]:
-    """Parse explicit skill items from a resume's Skills section."""
-    found: list[str] = []
+    """Parse explicit skill items from a resume's Skills section, validated by ML model when available."""
+    candidates: list[str] = []
     for line in lines:
         parts = re.split(r"[,;|•·/]+", line)
         for part in parts:
-            # Skip long prose sentences in a skills section
             words = part.strip().split()
             if 1 <= len(words) <= 5:
                 normalized = normalize_skill(part)
-                if normalized and len(normalized) >= 2:
-                    found.append(normalized)
-    return found
+                if normalized and len(normalized) >= 2 and not re.fullmatch(r"[\d\W]+", normalized):
+                    candidates.append(normalized)
+
+    if not candidates:
+        return []
+
+    validator = _load_skill_validator()
+    if validator is None:
+        return candidates
+
+    unknown = [c for c in candidates if c.lower() not in _ALIAS_TO_CANONICAL]
+    allowed_unknown: set[str] = set()
+    if unknown:
+        probs = validator.predict_proba(unknown)[:, 1]
+        for skill, prob in zip(unknown, probs):
+            if prob >= 0.45:
+                allowed_unknown.add(skill.lower())
+
+    return [
+        c
+        for c in candidates
+        if c.lower() in _ALIAS_TO_CANONICAL or c.lower() in allowed_unknown
+    ]
 
 
 def extract_skills(text: str, sections: dict[str, list[str]] | None = None) -> list[str]:

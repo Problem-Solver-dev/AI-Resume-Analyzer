@@ -1,16 +1,43 @@
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
-from fastapi.middleware.cors import CORSMiddleware
+from contextlib import asynccontextmanager
+from pathlib import Path
 
-from ai.inference.analyzer import analyze_resume_bytes, analyze_resume_text
-from ai.preprocessing.resume_parser import parse_resume_bytes
-from backend.app.schemas.analysis import AnalysisResponse, AnalyzeTextRequest
+from fastapi import Depends, FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+from sqlalchemy import text
+from sqlalchemy.orm import Session
+
+from backend.app.api import analysis, auth, history, jobs, reports
+from backend.app.core.config import settings
+from backend.app.database.session import get_db, init_db
+from backend.app.middleware.logging_middleware import RequestTimingMiddleware
+
+_TRAINED_MODEL_FILES = {
+    "resume_classifier": Path("ai/models/trained/resume_classifier.joblib"),
+    "skill_extractor": Path("ai/models/trained/skill_extractor_model.joblib"),
+    "resume_scorer": Path("ai/models/trained/resume_scorer.joblib"),
+    "ats_predictor": Path("ai/models/trained/ats_predictor.joblib"),
+    "job_matcher": Path("ai/models/trained/job_matcher.pt"),
+    "recommendation_engine": Path("ai/models/trained/recommendation_engine.joblib"),
+}
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    init_db()
+    yield
+
 
 app = FastAPI(
-    title="AI Resume Analyzer API",
-    version="0.1.0",
-    description="Backend API for resume parsing, skill extraction, category prediction, ATS/quality scoring, and job matching.",
+    title=settings.APP_NAME,
+    version=settings.APP_VERSION,
+    description=(
+        "Backend API for resume parsing, skill extraction, category prediction, "
+        "ATS/quality scoring, job matching, history persistence, and PDF report generation."
+    ),
+    lifespan=lifespan,
 )
 
+app.add_middleware(RequestTimingMiddleware)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -19,47 +46,34 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(auth.router)
+app.include_router(analysis.router)
+app.include_router(history.router)
+app.include_router(jobs.router)
+app.include_router(reports.router)
+
 
 @app.get("/health")
 def health_check() -> dict[str, str]:
-    """Health check endpoint."""
+    """Lightweight health check endpoint."""
     return {"status": "ok"}
 
 
-@app.post("/api/v1/parse/file")
-async def parse_resume_endpoint(file: UploadFile = File(...)) -> dict:
-    """Parse an uploaded PDF or TXT resume into structured JSON."""
-    filename = file.filename or "resume.pdf"
-    if not filename.lower().endswith((".pdf", ".txt")):
-        raise HTTPException(status_code=400, detail="Only .pdf and .txt files are supported.")
+@app.get("/api/v1/status")
+def system_status(db: Session = Depends(get_db)) -> dict:
+    """Detailed system status including database connectivity and AI model artifacts."""
+    db_status = "connected"
+    try:
+        db.execute(text("SELECT 1"))
+    except Exception:
+        db_status = "error"
 
-    data = await file.read()
-    if not data:
-        raise HTTPException(status_code=400, detail="Uploaded file is empty.")
-
-    parsed = parse_resume_bytes(data, filename=filename)
-    parsed.pop("cleaned_text", None)
-    return parsed
-
-
-@app.post("/api/v1/analyze/file", response_model=AnalysisResponse)
-async def analyze_resume_file_endpoint(
-    file: UploadFile = File(...),
-    job_description: str | None = Form(default=None),
-) -> dict:
-    """Analyze an uploaded PDF or TXT resume and optionally match against a job description."""
-    filename = file.filename or "resume.pdf"
-    if not filename.lower().endswith((".pdf", ".txt")):
-        raise HTTPException(status_code=400, detail="Only .pdf and .txt files are supported.")
-
-    data = await file.read()
-    if not data:
-        raise HTTPException(status_code=400, detail="Uploaded file is empty.")
-
-    return analyze_resume_bytes(data, filename=filename, job_description=job_description)
-
-
-@app.post("/api/v1/analyze/text", response_model=AnalysisResponse)
-def analyze_resume_text_endpoint(payload: AnalyzeTextRequest) -> dict:
-    """Analyze raw resume text and optionally match against a job description."""
-    return analyze_resume_text(payload.resume_text, job_description=payload.job_description)
+    models_status = {
+        name: path.exists() for name, path in _TRAINED_MODEL_FILES.items()
+    }
+    return {
+        "status": "ok" if db_status == "connected" else "degraded",
+        "version": settings.APP_VERSION,
+        "database": db_status,
+        "models": models_status,
+    }

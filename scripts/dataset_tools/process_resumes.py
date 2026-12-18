@@ -30,9 +30,13 @@ def process_all_resumes(raw_dir: Path = RAW_DIR, out_file: Path = OUT_FILE) -> d
                         "name": parsed["name"],
                         "email": parsed["email"],
                         "phone": parsed["phone"],
+                        "linkedin": parsed["linkedin"],
+                        "github": parsed["github"],
                         "skills": parsed["skills"],
                         "sections": list(parsed["sections"].keys()),
+                        "sections_map": parsed["sections"],
                         "word_count": parsed["word_count"],
+                        "char_count": parsed["char_count"],
                         "cleaned_text": parsed["cleaned_text"],
                     }
                     fh.write(json.dumps(record, ensure_ascii=False) + "\n")

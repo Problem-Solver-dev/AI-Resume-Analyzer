@@ -1,0 +1,8 @@
+{
+  "model": "pytorch_siamese_job_matcher",
+  "pairs_train": 11916,
+  "pairs_test": 2982,
+  "mae": 0.0722,
+  "pearson_r": 0.838,
+  "pairwise_ranking_auc": 0.9225
+}

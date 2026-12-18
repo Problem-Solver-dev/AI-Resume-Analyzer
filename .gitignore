@@ -6,11 +6,17 @@ venv/
 
 # Models
 *.pt
+!ai/models/trained/job_matcher.pt
 *.pth
 *.onnx
 
 # Processed Datasets
 ai/datasets/processed/resumes/*.jsonl
+
+# Backend Runtime Artifacts
+backend/*.db
+backend/reports/*.pdf
+backend/uploads/*
 
 # Jupyter
 .ipynb_checkpoints/
@@ -33,6 +39,7 @@ frontend/.flutter-plugins-dependencies
 
 # Environment
 .env
+backend/.env
 
 # OS
 .DS_Store

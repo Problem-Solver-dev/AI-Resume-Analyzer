@@ -1,0 +1,4850 @@
+{
+  "ACCOUNTANT": [
+    {
+      "skill": "Accounting",
+      "weight": 115.0,
+      "count": 115
+    },
+    {
+      "skill": "Excel",
+      "weight": 84.0,
+      "count": 84
+    },
+    {
+      "skill": "Sales",
+      "weight": 68.0,
+      "count": 68
+    },
+    {
+      "skill": "Financial Reporting",
+      "weight": 58.503,
+      "count": 54
+    },
+    {
+      "skill": "Communication",
+      "weight": 58.0,
+      "count": 58
+    },
+    {
+      "skill": "financial statements",
+      "weight": 56.405,
+      "count": 39
+    },
+    {
+      "skill": "general ledger",
+      "weight": 44.075,
+      "count": 23
+    },
+    {
+      "skill": "QuickBooks",
+      "weight": 44.033,
+      "count": 36
+    },
+    {
+      "skill": "ERP",
+      "weight": 44.0,
+      "count": 44
+    },
+    {
+      "skill": "fixed assets",
+      "weight": 41.261,
+      "count": 17
+    },
+    {
+      "skill": "financial",
+      "weight": 40.0,
+      "count": 40
+    },
+    {
+      "skill": "GL",
+      "weight": 39.656,
+      "count": 14
+    },
+    {
+      "skill": "financial reports",
+      "weight": 38.04,
+      "count": 23
+    },
+    {
+      "skill": "reporting",
+      "weight": 37.47,
+      "count": 36
+    },
+    {
+      "skill": "General Ledger",
+      "weight": 34.493,
+      "count": 18
+    },
+    {
+      "skill": "AR",
+      "weight": 34.493,
+      "count": 18
+    },
+    {
+      "skill": "balance sheet",
+      "weight": 34.231,
+      "count": 16
+    },
+    {
+      "skill": "ledger",
+      "weight": 34.094,
+      "count": 15
+    },
+    {
+      "skill": "accruals",
+      "weight": 31.822,
+      "count": 14
+    },
+    {
+      "skill": "bank reconciliations",
+      "weight": 31.313,
+      "count": 12
+    },
+    {
+      "skill": "processes",
+      "weight": 31.0,
+      "count": 31
+    },
+    {
+      "skill": "Accountant",
+      "weight": 29.952,
+      "count": 14
+    },
+    {
+      "skill": "year-end",
+      "weight": 29.477,
+      "count": 17
+    },
+    {
+      "skill": "closing",
+      "weight": 29.251,
+      "count": 27
+    },
+    {
+      "skill": "budget",
+      "weight": 29.0,
+      "count": 29
+    },
+    {
+      "skill": "Word",
+      "weight": 29.0,
+      "count": 29
+    },
+    {
+      "skill": "Outlook",
+      "weight": 29.0,
+      "count": 29
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 29.0,
+      "count": 29
+    },
+    {
+      "skill": "documentation",
+      "weight": 28.0,
+      "count": 28
+    },
+    {
+      "skill": "Peachtree",
+      "weight": 27.276,
+      "count": 12
+    },
+    {
+      "skill": "accounting system",
+      "weight": 26.698,
+      "count": 11
+    },
+    {
+      "skill": "Financial",
+      "weight": 26.57,
+      "count": 20
+    },
+    {
+      "skill": "AP",
+      "weight": 26.01,
+      "count": 15
+    },
+    {
+      "skill": "policies",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "Payroll",
+      "weight": 25.836,
+      "count": 22
+    },
+    {
+      "skill": "Leadership",
+      "weight": 25.0,
+      "count": 25
+    },
+    {
+      "skill": "billing",
+      "weight": 24.918,
+      "count": 23
+    },
+    {
+      "skill": "payroll",
+      "weight": 24.812,
+      "count": 22
+    },
+    {
+      "skill": "Fixed Assets",
+      "weight": 24.271,
+      "count": 10
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 24.0,
+      "count": 24
+    }
+  ],
+  "ADVOCATE": [
+    {
+      "skill": "Communication",
+      "weight": 77.0,
+      "count": 77
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 68.0,
+      "count": 68
+    },
+    {
+      "skill": "Sales",
+      "weight": 60.0,
+      "count": 60
+    },
+    {
+      "skill": "Excel",
+      "weight": 53.0,
+      "count": 53
+    },
+    {
+      "skill": "Leadership",
+      "weight": 50.0,
+      "count": 50
+    },
+    {
+      "skill": "Marketing",
+      "weight": 29.0,
+      "count": 29
+    },
+    {
+      "skill": "quality",
+      "weight": 21.0,
+      "count": 21
+    },
+    {
+      "skill": "Accounting",
+      "weight": 20.0,
+      "count": 20
+    },
+    {
+      "skill": "policies",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "client",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "processes",
+      "weight": 17.0,
+      "count": 17
+    },
+    {
+      "skill": "clients",
+      "weight": 17.0,
+      "count": 17
+    },
+    {
+      "skill": "financial",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "Word",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "Project Management",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "Microsoft Office",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "database",
+      "weight": 13.531,
+      "count": 13
+    },
+    {
+      "skill": "insurance",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "Mental Health",
+      "weight": 12.837,
+      "count": 6
+    },
+    {
+      "skill": "High customer service standards",
+      "weight": 12.481,
+      "count": 4
+    },
+    {
+      "skill": "money",
+      "weight": 12.406,
+      "count": 11
+    },
+    {
+      "skill": "Scheduling",
+      "weight": 12.406,
+      "count": 11
+    },
+    {
+      "skill": "forms",
+      "weight": 11.917,
+      "count": 11
+    },
+    {
+      "skill": "documentation",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "trauma",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "phones",
+      "weight": 10.576,
+      "count": 7
+    },
+    {
+      "skill": "safety",
+      "weight": 10.408,
+      "count": 10
+    },
+    {
+      "skill": "call center",
+      "weight": 10.124,
+      "count": 7
+    },
+    {
+      "skill": "Case Management",
+      "weight": 10.108,
+      "count": 5
+    },
+    {
+      "skill": "office",
+      "weight": 10.0,
+      "count": 10
+    },
+    {
+      "skill": "Outlook",
+      "weight": 10.0,
+      "count": 10
+    },
+    {
+      "skill": "Coach",
+      "weight": 9.924,
+      "count": 6
+    },
+    {
+      "skill": "counseling",
+      "weight": 9.785,
+      "count": 8
+    },
+    {
+      "skill": "Billing",
+      "weight": 9.785,
+      "count": 8
+    },
+    {
+      "skill": "progress",
+      "weight": 9.75,
+      "count": 9
+    },
+    {
+      "skill": "agency",
+      "weight": 9.75,
+      "count": 9
+    },
+    {
+      "skill": "Relationship and team building",
+      "weight": 9.708,
+      "count": 4
+    },
+    {
+      "skill": "Medical",
+      "weight": 9.708,
+      "count": 4
+    },
+    {
+      "skill": "filing",
+      "weight": 9.395,
+      "count": 8
+    }
+  ],
+  "AGRICULTURE": [
+    {
+      "skill": "Communication",
+      "weight": 40.0,
+      "count": 40
+    },
+    {
+      "skill": "Leadership",
+      "weight": 31.0,
+      "count": 31
+    },
+    {
+      "skill": "Excel",
+      "weight": 27.0,
+      "count": 27
+    },
+    {
+      "skill": "Sales",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "Marketing",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "Project Management",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "Accounting",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "Research",
+      "weight": 9.367,
+      "count": 9
+    },
+    {
+      "skill": "Goal Setting",
+      "weight": 9.361,
+      "count": 3
+    },
+    {
+      "skill": "Office",
+      "weight": 8.327,
+      "count": 8
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 8.0,
+      "count": 8
+    },
+    {
+      "skill": "research",
+      "weight": 7.286,
+      "count": 7
+    },
+    {
+      "skill": "training materials",
+      "weight": 7.284,
+      "count": 4
+    },
+    {
+      "skill": "irrigation",
+      "weight": 7.051,
+      "count": 2
+    },
+    {
+      "skill": "quality",
+      "weight": 7.0,
+      "count": 7
+    },
+    {
+      "skill": "Data Analysis",
+      "weight": 7.0,
+      "count": 7
+    },
+    {
+      "skill": "Power Point",
+      "weight": 6.5,
+      "count": 6
+    },
+    {
+      "skill": "HPLC",
+      "weight": 6.241,
+      "count": 2
+    },
+    {
+      "skill": "GC",
+      "weight": 6.241,
+      "count": 2
+    },
+    {
+      "skill": "Word",
+      "weight": 6.0,
+      "count": 6
+    },
+    {
+      "skill": "Microsoft Word",
+      "weight": 6.0,
+      "count": 6
+    },
+    {
+      "skill": "Web site",
+      "weight": 5.665,
+      "count": 2
+    },
+    {
+      "skill": "PhD",
+      "weight": 5.665,
+      "count": 2
+    },
+    {
+      "skill": "Pandas",
+      "weight": 5.665,
+      "count": 2
+    },
+    {
+      "skill": "MAC OS",
+      "weight": 5.665,
+      "count": 2
+    },
+    {
+      "skill": "ELISA",
+      "weight": 5.665,
+      "count": 2
+    },
+    {
+      "skill": "Credit",
+      "weight": 5.417,
+      "count": 5
+    },
+    {
+      "skill": "UV",
+      "weight": 5.219,
+      "count": 2
+    },
+    {
+      "skill": "Community Service",
+      "weight": 5.219,
+      "count": 2
+    },
+    {
+      "skill": "reporting",
+      "weight": 5.204,
+      "count": 5
+    },
+    {
+      "skill": "processes",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "presentations",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "office",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "English",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "clerical",
+      "weight": 4.893,
+      "count": 4
+    },
+    {
+      "skill": "Teaching",
+      "weight": 4.893,
+      "count": 4
+    },
+    {
+      "skill": "grant proposals",
+      "weight": 4.854,
+      "count": 2
+    },
+    {
+      "skill": "Project planning",
+      "weight": 4.854,
+      "count": 2
+    },
+    {
+      "skill": "Powerful negotiator",
+      "weight": 4.854,
+      "count": 2
+    }
+  ],
+  "APPAREL": [
+    {
+      "skill": "Sales",
+      "weight": 87.0,
+      "count": 87
+    },
+    {
+      "skill": "Communication",
+      "weight": 59.0,
+      "count": 59
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 57.0,
+      "count": 57
+    },
+    {
+      "skill": "Excel",
+      "weight": 42.0,
+      "count": 42
+    },
+    {
+      "skill": "Marketing",
+      "weight": 41.0,
+      "count": 41
+    },
+    {
+      "skill": "Leadership",
+      "weight": 34.0,
+      "count": 34
+    },
+    {
+      "skill": "merchandising",
+      "weight": 22.662,
+      "count": 15
+    },
+    {
+      "skill": "quality",
+      "weight": 21.0,
+      "count": 21
+    },
+    {
+      "skill": "Merchandising",
+      "weight": 20.538,
+      "count": 13
+    },
+    {
+      "skill": "inventory",
+      "weight": 20.0,
+      "count": 20
+    },
+    {
+      "skill": "Accounting",
+      "weight": 20.0,
+      "count": 20
+    },
+    {
+      "skill": "policies",
+      "weight": 17.0,
+      "count": 17
+    },
+    {
+      "skill": "payroll",
+      "weight": 15.79,
+      "count": 14
+    },
+    {
+      "skill": "selling",
+      "weight": 15.267,
+      "count": 13
+    },
+    {
+      "skill": "Word",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "Project Management",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "reporting",
+      "weight": 12.49,
+      "count": 12
+    },
+    {
+      "skill": "fashion",
+      "weight": 11.57,
+      "count": 8
+    },
+    {
+      "skill": "Loss Prevention",
+      "weight": 11.365,
+      "count": 5
+    },
+    {
+      "skill": "Fashion",
+      "weight": 11.365,
+      "count": 5
+    },
+    {
+      "skill": "personnel",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "Microsoft Office",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "pricing",
+      "weight": 10.834,
+      "count": 10
+    },
+    {
+      "skill": "PLM",
+      "weight": 10.438,
+      "count": 4
+    },
+    {
+      "skill": "Product Development",
+      "weight": 10.404,
+      "count": 6
+    },
+    {
+      "skill": "processes",
+      "weight": 10.0,
+      "count": 10
+    },
+    {
+      "skill": "office",
+      "weight": 10.0,
+      "count": 10
+    },
+    {
+      "skill": "receiving",
+      "weight": 9.395,
+      "count": 8
+    },
+    {
+      "skill": "Inventory",
+      "weight": 9.367,
+      "count": 9
+    },
+    {
+      "skill": "documentation",
+      "weight": 9.0,
+      "count": 9
+    },
+    {
+      "skill": "retail",
+      "weight": 8.667,
+      "count": 8
+    },
+    {
+      "skill": "hiring",
+      "weight": 8.667,
+      "count": 8
+    },
+    {
+      "skill": "budgets",
+      "weight": 8.327,
+      "count": 8
+    },
+    {
+      "skill": "shipping",
+      "weight": 8.22,
+      "count": 7
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 8.0,
+      "count": 8
+    },
+    {
+      "skill": "ERP",
+      "weight": 8.0,
+      "count": 8
+    },
+    {
+      "skill": "special events",
+      "weight": 7.971,
+      "count": 6
+    },
+    {
+      "skill": "Scheduling",
+      "weight": 7.895,
+      "count": 7
+    },
+    {
+      "skill": "Google Analytics",
+      "weight": 7.665,
+      "count": 4
+    },
+    {
+      "skill": "Cashier",
+      "weight": 7.665,
+      "count": 4
+    }
+  ],
+  "ARTS": [
+    {
+      "skill": "Communication",
+      "weight": 62.0,
+      "count": 62
+    },
+    {
+      "skill": "Sales",
+      "weight": 50.0,
+      "count": 50
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 47.0,
+      "count": 47
+    },
+    {
+      "skill": "Leadership",
+      "weight": 43.0,
+      "count": 43
+    },
+    {
+      "skill": "Marketing",
+      "weight": 40.0,
+      "count": 40
+    },
+    {
+      "skill": "Excel",
+      "weight": 29.0,
+      "count": 29
+    },
+    {
+      "skill": "Arts",
+      "weight": 24.809,
+      "count": 15
+    },
+    {
+      "skill": "Word",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "instruction",
+      "weight": 15.267,
+      "count": 13
+    },
+    {
+      "skill": "academic",
+      "weight": 14.614,
+      "count": 11
+    },
+    {
+      "skill": "Project Management",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "Microsoft Office",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "Accounting",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "Teaching",
+      "weight": 12.231,
+      "count": 10
+    },
+    {
+      "skill": "Reading",
+      "weight": 12.138,
+      "count": 7
+    },
+    {
+      "skill": "arts",
+      "weight": 11.577,
+      "count": 7
+    },
+    {
+      "skill": "Microsoft Word",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "English",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "workshops",
+      "weight": 10.151,
+      "count": 9
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 10.0,
+      "count": 10
+    },
+    {
+      "skill": "Instructor",
+      "weight": 9.924,
+      "count": 6
+    },
+    {
+      "skill": "progress",
+      "weight": 9.75,
+      "count": 9
+    },
+    {
+      "skill": "Research",
+      "weight": 9.367,
+      "count": 9
+    },
+    {
+      "skill": "Lesson Planning",
+      "weight": 9.361,
+      "count": 3
+    },
+    {
+      "skill": "lesson plans",
+      "weight": 8.558,
+      "count": 4
+    },
+    {
+      "skill": "Teacher",
+      "weight": 8.558,
+      "count": 4
+    },
+    {
+      "skill": "Photoshop",
+      "weight": 8.22,
+      "count": 7
+    },
+    {
+      "skill": "scheduling",
+      "weight": 8.0,
+      "count": 8
+    },
+    {
+      "skill": "Outlook",
+      "weight": 8.0,
+      "count": 8
+    },
+    {
+      "skill": "Access",
+      "weight": 8.0,
+      "count": 8
+    },
+    {
+      "skill": "teaching",
+      "weight": 7.971,
+      "count": 6
+    },
+    {
+      "skill": "teacher",
+      "weight": 7.899,
+      "count": 5
+    },
+    {
+      "skill": "Creative Writing",
+      "weight": 7.828,
+      "count": 3
+    },
+    {
+      "skill": "Illustrator",
+      "weight": 7.647,
+      "count": 6
+    },
+    {
+      "skill": "basic",
+      "weight": 7.286,
+      "count": 7
+    },
+    {
+      "skill": "Training",
+      "weight": 7.286,
+      "count": 7
+    },
+    {
+      "skill": "short stories",
+      "weight": 7.051,
+      "count": 2
+    },
+    {
+      "skill": "poetry",
+      "weight": 7.051,
+      "count": 2
+    },
+    {
+      "skill": "Modern",
+      "weight": 7.051,
+      "count": 2
+    },
+    {
+      "skill": "Fast paced worker",
+      "weight": 7.051,
+      "count": 2
+    }
+  ],
+  "AUTOMOBILE": [
+    {
+      "skill": "Customer Service",
+      "weight": 22.0,
+      "count": 22
+    },
+    {
+      "skill": "Sales",
+      "weight": 21.0,
+      "count": 21
+    },
+    {
+      "skill": "Communication",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "Excel",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "Leadership",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "CA",
+      "weight": 9.065,
+      "count": 6
+    },
+    {
+      "skill": "clients",
+      "weight": 8.0,
+      "count": 8
+    },
+    {
+      "skill": "call center",
+      "weight": 7.231,
+      "count": 5
+    },
+    {
+      "skill": "Criminal Justice",
+      "weight": 7.051,
+      "count": 2
+    },
+    {
+      "skill": "Project Management",
+      "weight": 7.0,
+      "count": 7
+    },
+    {
+      "skill": "Accounting",
+      "weight": 7.0,
+      "count": 7
+    },
+    {
+      "skill": "Telephone inquiries specialist",
+      "weight": 6.819,
+      "count": 3
+    },
+    {
+      "skill": "SQL Server",
+      "weight": 6.065,
+      "count": 3
+    },
+    {
+      "skill": "personnel",
+      "weight": 6.0,
+      "count": 6
+    },
+    {
+      "skill": "contracts",
+      "weight": 6.0,
+      "count": 6
+    },
+    {
+      "skill": "Word",
+      "weight": 6.0,
+      "count": 6
+    },
+    {
+      "skill": "Marketing",
+      "weight": 6.0,
+      "count": 6
+    },
+    {
+      "skill": "Data Analysis",
+      "weight": 6.0,
+      "count": 6
+    },
+    {
+      "skill": "police",
+      "weight": 5.749,
+      "count": 3
+    },
+    {
+      "skill": "SQL",
+      "weight": 5.639,
+      "count": 5
+    },
+    {
+      "skill": "Self-directed",
+      "weight": 5.463,
+      "count": 3
+    },
+    {
+      "skill": "automobiles",
+      "weight": 5.219,
+      "count": 2
+    },
+    {
+      "skill": "Oracle",
+      "weight": 5.204,
+      "count": 5
+    },
+    {
+      "skill": "Customer service expert",
+      "weight": 5.202,
+      "count": 3
+    },
+    {
+      "skill": "quality",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "insurance",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "financial",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "client",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "Outlook",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "customer services",
+      "weight": 4.962,
+      "count": 3
+    },
+    {
+      "skill": "Call Center",
+      "weight": 4.962,
+      "count": 3
+    },
+    {
+      "skill": "Simulation",
+      "weight": 4.546,
+      "count": 2
+    },
+    {
+      "skill": "MATLAB",
+      "weight": 4.546,
+      "count": 2
+    },
+    {
+      "skill": "Telecommunication skills",
+      "weight": 4.279,
+      "count": 2
+    },
+    {
+      "skill": "telephone",
+      "weight": 4.163,
+      "count": 4
+    },
+    {
+      "skill": "safety",
+      "weight": 4.163,
+      "count": 4
+    },
+    {
+      "skill": "decision-making",
+      "weight": 4.043,
+      "count": 2
+    },
+    {
+      "skill": "Quality assurance",
+      "weight": 4.043,
+      "count": 2
+    },
+    {
+      "skill": "Professional and mature",
+      "weight": 4.043,
+      "count": 2
+    },
+    {
+      "skill": "Dec",
+      "weight": 4.043,
+      "count": 2
+    }
+  ],
+  "AVIATION": [
+    {
+      "skill": "Communication",
+      "weight": 58.0,
+      "count": 58
+    },
+    {
+      "skill": "Leadership",
+      "weight": 50.0,
+      "count": 50
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 49.0,
+      "count": 49
+    },
+    {
+      "skill": "Excel",
+      "weight": 47.0,
+      "count": 47
+    },
+    {
+      "skill": "Sales",
+      "weight": 39.0,
+      "count": 39
+    },
+    {
+      "skill": "Safety",
+      "weight": 28.132,
+      "count": 23
+    },
+    {
+      "skill": "Accounting",
+      "weight": 25.0,
+      "count": 25
+    },
+    {
+      "skill": "Navy",
+      "weight": 23.155,
+      "count": 14
+    },
+    {
+      "skill": "Word",
+      "weight": 23.0,
+      "count": 23
+    },
+    {
+      "skill": "Naval",
+      "weight": 21.394,
+      "count": 10
+    },
+    {
+      "skill": "Project Management",
+      "weight": 21.0,
+      "count": 21
+    },
+    {
+      "skill": "personnel",
+      "weight": 20.0,
+      "count": 20
+    },
+    {
+      "skill": "inventory",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "Aviation",
+      "weight": 18.266,
+      "count": 7
+    },
+    {
+      "skill": "troubleshooting",
+      "weight": 18.014,
+      "count": 13
+    },
+    {
+      "skill": "Logistics",
+      "weight": 17.124,
+      "count": 14
+    },
+    {
+      "skill": "safety",
+      "weight": 16.653,
+      "count": 16
+    },
+    {
+      "skill": "quality",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "policies",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "Microsoft Office",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "Weapons",
+      "weight": 15.657,
+      "count": 6
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "Outlook",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "test equipment",
+      "weight": 14.163,
+      "count": 5
+    },
+    {
+      "skill": "Schematics",
+      "weight": 14.163,
+      "count": 5
+    },
+    {
+      "skill": "weapons",
+      "weight": 14.152,
+      "count": 7
+    },
+    {
+      "skill": "Marketing",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "documentation",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "technical manuals",
+      "weight": 12.481,
+      "count": 4
+    },
+    {
+      "skill": "Six Sigma",
+      "weight": 11.957,
+      "count": 9
+    },
+    {
+      "skill": "Windows",
+      "weight": 11.744,
+      "count": 10
+    },
+    {
+      "skill": "Inspection",
+      "weight": 11.577,
+      "count": 7
+    },
+    {
+      "skill": "Army",
+      "weight": 11.577,
+      "count": 7
+    },
+    {
+      "skill": "Management Information System",
+      "weight": 11.33,
+      "count": 4
+    },
+    {
+      "skill": "inspection",
+      "weight": 11.085,
+      "count": 8
+    },
+    {
+      "skill": "Troubleshooting",
+      "weight": 11.085,
+      "count": 8
+    },
+    {
+      "skill": "Sheet Metal",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "General Aviation",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "Aviation Maintenance",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "receiving",
+      "weight": 10.569,
+      "count": 9
+    }
+  ],
+  "BANKING": [
+    {
+      "skill": "Sales",
+      "weight": 87.0,
+      "count": 87
+    },
+    {
+      "skill": "Communication",
+      "weight": 68.0,
+      "count": 68
+    },
+    {
+      "skill": "Leadership",
+      "weight": 60.0,
+      "count": 60
+    },
+    {
+      "skill": "Excel",
+      "weight": 57.0,
+      "count": 57
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 56.0,
+      "count": 56
+    },
+    {
+      "skill": "Marketing",
+      "weight": 49.0,
+      "count": 49
+    },
+    {
+      "skill": "clients",
+      "weight": 45.0,
+      "count": 45
+    },
+    {
+      "skill": "Accounting",
+      "weight": 39.0,
+      "count": 39
+    },
+    {
+      "skill": "banking",
+      "weight": 33.135,
+      "count": 26
+    },
+    {
+      "skill": "Project Management",
+      "weight": 33.0,
+      "count": 33
+    },
+    {
+      "skill": "Banking",
+      "weight": 30.957,
+      "count": 17
+    },
+    {
+      "skill": "client",
+      "weight": 30.0,
+      "count": 30
+    },
+    {
+      "skill": "Financial Reporting",
+      "weight": 29.251,
+      "count": 27
+    },
+    {
+      "skill": "financial",
+      "weight": 29.0,
+      "count": 29
+    },
+    {
+      "skill": "quality",
+      "weight": 25.0,
+      "count": 25
+    },
+    {
+      "skill": "documentation",
+      "weight": 25.0,
+      "count": 25
+    },
+    {
+      "skill": "credit",
+      "weight": 24.98,
+      "count": 24
+    },
+    {
+      "skill": "processes",
+      "weight": 23.0,
+      "count": 23
+    },
+    {
+      "skill": "policies",
+      "weight": 23.0,
+      "count": 23
+    },
+    {
+      "skill": "Financial",
+      "weight": 22.585,
+      "count": 17
+    },
+    {
+      "skill": "reporting",
+      "weight": 20.816,
+      "count": 20
+    },
+    {
+      "skill": "SQL",
+      "weight": 18.045,
+      "count": 16
+    },
+    {
+      "skill": "budget",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "Word",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "due diligence",
+      "weight": 17.115,
+      "count": 8
+    },
+    {
+      "skill": "market",
+      "weight": 17.0,
+      "count": 17
+    },
+    {
+      "skill": "risk analysis",
+      "weight": 15.657,
+      "count": 6
+    },
+    {
+      "skill": "retail",
+      "weight": 15.167,
+      "count": 14
+    },
+    {
+      "skill": "pricing",
+      "weight": 15.167,
+      "count": 14
+    },
+    {
+      "skill": "Credit",
+      "weight": 15.167,
+      "count": 14
+    },
+    {
+      "skill": "Real Estate",
+      "weight": 15.108,
+      "count": 10
+    },
+    {
+      "skill": "investments",
+      "weight": 14.152,
+      "count": 7
+    },
+    {
+      "skill": "Microsoft Office",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "Oracle",
+      "weight": 13.531,
+      "count": 13
+    },
+    {
+      "skill": "Outlook",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "Access",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "ATM",
+      "weight": 12.837,
+      "count": 6
+    },
+    {
+      "skill": "funds",
+      "weight": 12.744,
+      "count": 10
+    },
+    {
+      "skill": "database",
+      "weight": 12.49,
+      "count": 12
+    }
+  ],
+  "BPO": [
+    {
+      "skill": "Sales",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "Leadership",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "Marketing",
+      "weight": 9.0,
+      "count": 9
+    },
+    {
+      "skill": "Communication",
+      "weight": 9.0,
+      "count": 9
+    },
+    {
+      "skill": "Customer Services",
+      "weight": 8.498,
+      "count": 3
+    },
+    {
+      "skill": "Excel",
+      "weight": 8.0,
+      "count": 8
+    },
+    {
+      "skill": "Client",
+      "weight": 7.895,
+      "count": 7
+    },
+    {
+      "skill": "Troubleshooting",
+      "weight": 6.928,
+      "count": 5
+    },
+    {
+      "skill": "EIGRP",
+      "weight": 6.241,
+      "count": 2
+    },
+    {
+      "skill": "Computer Hardware",
+      "weight": 6.241,
+      "count": 2
+    },
+    {
+      "skill": "ERP",
+      "weight": 6.0,
+      "count": 6
+    },
+    {
+      "skill": "Documentation",
+      "weight": 5.639,
+      "count": 5
+    },
+    {
+      "skill": "CCNA",
+      "weight": 5.219,
+      "count": 2
+    },
+    {
+      "skill": "quality",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "policies",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "financial",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "clients",
+      "weight": 5.0,
+      "count": 5
+    },
+    {
+      "skill": "Microsoft office",
+      "weight": 4.962,
+      "count": 3
+    },
+    {
+      "skill": "recruiting",
+      "weight": 4.893,
+      "count": 4
+    },
+    {
+      "skill": "wise",
+      "weight": 4.854,
+      "count": 2
+    },
+    {
+      "skill": "GUI",
+      "weight": 4.279,
+      "count": 2
+    },
+    {
+      "skill": "reporting",
+      "weight": 4.163,
+      "count": 4
+    },
+    {
+      "skill": "Office",
+      "weight": 4.163,
+      "count": 4
+    },
+    {
+      "skill": "process improvement",
+      "weight": 4.157,
+      "count": 3
+    },
+    {
+      "skill": "vendor relations",
+      "weight": 4.043,
+      "count": 2
+    },
+    {
+      "skill": "real time",
+      "weight": 4.043,
+      "count": 2
+    },
+    {
+      "skill": "printer",
+      "weight": 4.043,
+      "count": 2
+    },
+    {
+      "skill": "Logic",
+      "weight": 4.043,
+      "count": 2
+    },
+    {
+      "skill": "DNS",
+      "weight": 4.043,
+      "count": 2
+    },
+    {
+      "skill": "processes",
+      "weight": 4.0,
+      "count": 4
+    },
+    {
+      "skill": "client",
+      "weight": 4.0,
+      "count": 4
+    },
+    {
+      "skill": "Project Management",
+      "weight": 4.0,
+      "count": 4
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 4.0,
+      "count": 4
+    },
+    {
+      "skill": "Microsoft Office",
+      "weight": 4.0,
+      "count": 4
+    },
+    {
+      "skill": "Accounting",
+      "weight": 4.0,
+      "count": 4
+    },
+    {
+      "skill": "Windows 8",
+      "weight": 3.833,
+      "count": 2
+    },
+    {
+      "skill": "DHCP",
+      "weight": 3.833,
+      "count": 2
+    },
+    {
+      "skill": "Network",
+      "weight": 3.823,
+      "count": 3
+    },
+    {
+      "skill": "Enterprise",
+      "weight": 3.669,
+      "count": 3
+    }
+  ],
+  "BUSINESS-DEVELOPMENT": [
+    {
+      "skill": "Sales",
+      "weight": 119.0,
+      "count": 119
+    },
+    {
+      "skill": "Marketing",
+      "weight": 100.0,
+      "count": 100
+    },
+    {
+      "skill": "Communication",
+      "weight": 68.0,
+      "count": 68
+    },
+    {
+      "skill": "Leadership",
+      "weight": 66.0,
+      "count": 66
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 53.0,
+      "count": 53
+    },
+    {
+      "skill": "Excel",
+      "weight": 32.0,
+      "count": 32
+    },
+    {
+      "skill": "Project Management",
+      "weight": 30.0,
+      "count": 30
+    },
+    {
+      "skill": "clients",
+      "weight": 28.0,
+      "count": 28
+    },
+    {
+      "skill": "market",
+      "weight": 23.0,
+      "count": 23
+    },
+    {
+      "skill": "client",
+      "weight": 23.0,
+      "count": 23
+    },
+    {
+      "skill": "Accounting",
+      "weight": 23.0,
+      "count": 23
+    },
+    {
+      "skill": "presentations",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "contracts",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "strategy",
+      "weight": 18.735,
+      "count": 18
+    },
+    {
+      "skill": "cold calling",
+      "weight": 17.115,
+      "count": 8
+    },
+    {
+      "skill": "policies",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "budget",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "selling",
+      "weight": 15.267,
+      "count": 13
+    },
+    {
+      "skill": "advertising",
+      "weight": 15.267,
+      "count": 13
+    },
+    {
+      "skill": "strategic",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "Research",
+      "weight": 14.572,
+      "count": 14
+    },
+    {
+      "skill": "networking",
+      "weight": 14.092,
+      "count": 12
+    },
+    {
+      "skill": "quality",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "Market",
+      "weight": 13.857,
+      "count": 10
+    },
+    {
+      "skill": "Customer Relationship Management",
+      "weight": 12.747,
+      "count": 7
+    },
+    {
+      "skill": "managing",
+      "weight": 12.49,
+      "count": 12
+    },
+    {
+      "skill": "Budgeting",
+      "weight": 12.471,
+      "count": 9
+    },
+    {
+      "skill": "inventory",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "insurance",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "ERP",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "Budget",
+      "weight": 11.917,
+      "count": 11
+    },
+    {
+      "skill": "Account Management",
+      "weight": 11.57,
+      "count": 8
+    },
+    {
+      "skill": "competitive",
+      "weight": 11.47,
+      "count": 9
+    },
+    {
+      "skill": "Director",
+      "weight": 11.449,
+      "count": 11
+    },
+    {
+      "skill": "Account management",
+      "weight": 11.365,
+      "count": 5
+    },
+    {
+      "skill": "benefits",
+      "weight": 11.278,
+      "count": 10
+    },
+    {
+      "skill": "closing",
+      "weight": 10.834,
+      "count": 10
+    },
+    {
+      "skill": "Financial Reporting",
+      "weight": 10.834,
+      "count": 10
+    },
+    {
+      "skill": "Promotional",
+      "weight": 10.697,
+      "count": 5
+    },
+    {
+      "skill": "Cold Calling",
+      "weight": 10.697,
+      "count": 5
+    }
+  ],
+  "CHEF": [
+    {
+      "skill": "Communication",
+      "weight": 70.0,
+      "count": 70
+    },
+    {
+      "skill": "Sales",
+      "weight": 64.0,
+      "count": 64
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 54.0,
+      "count": 54
+    },
+    {
+      "skill": "Leadership",
+      "weight": 48.0,
+      "count": 48
+    },
+    {
+      "skill": "Excel",
+      "weight": 35.0,
+      "count": 35
+    },
+    {
+      "skill": "Marketing",
+      "weight": 33.0,
+      "count": 33
+    },
+    {
+      "skill": "quality",
+      "weight": 28.0,
+      "count": 28
+    },
+    {
+      "skill": "inventory",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "Cooking",
+      "weight": 24.271,
+      "count": 10
+    },
+    {
+      "skill": "safety",
+      "weight": 23.939,
+      "count": 23
+    },
+    {
+      "skill": "cooking",
+      "weight": 22.238,
+      "count": 11
+    },
+    {
+      "skill": "Accounting",
+      "weight": 21.0,
+      "count": 21
+    },
+    {
+      "skill": "purchasing",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "work-flow",
+      "weight": 17.629,
+      "count": 5
+    },
+    {
+      "skill": "cost control",
+      "weight": 16.389,
+      "count": 9
+    },
+    {
+      "skill": "restaurant operations",
+      "weight": 14.103,
+      "count": 4
+    },
+    {
+      "skill": "hiring",
+      "weight": 13.001,
+      "count": 12
+    },
+    {
+      "skill": "Beautiful presentation of food",
+      "weight": 12.481,
+      "count": 4
+    },
+    {
+      "skill": "Safety",
+      "weight": 12.231,
+      "count": 10
+    },
+    {
+      "skill": "scheduling",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "budget",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "receiving",
+      "weight": 11.744,
+      "count": 10
+    },
+    {
+      "skill": "inventory control",
+      "weight": 11.47,
+      "count": 9
+    },
+    {
+      "skill": "Inventory",
+      "weight": 11.449,
+      "count": 11
+    },
+    {
+      "skill": "costing",
+      "weight": 11.365,
+      "count": 5
+    },
+    {
+      "skill": "Budgeting",
+      "weight": 11.085,
+      "count": 8
+    },
+    {
+      "skill": "Purchasing",
+      "weight": 11.008,
+      "count": 9
+    },
+    {
+      "skill": "personnel",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "Project Management",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "special events",
+      "weight": 10.628,
+      "count": 8
+    },
+    {
+      "skill": "Menu planning",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "producing",
+      "weight": 10.576,
+      "count": 7
+    },
+    {
+      "skill": "General Manager",
+      "weight": 10.438,
+      "count": 4
+    },
+    {
+      "skill": "profit",
+      "weight": 10.408,
+      "count": 10
+    },
+    {
+      "skill": "customer satisfaction",
+      "weight": 10.0,
+      "count": 10
+    },
+    {
+      "skill": "English",
+      "weight": 10.0,
+      "count": 10
+    },
+    {
+      "skill": "pricing",
+      "weight": 9.75,
+      "count": 9
+    },
+    {
+      "skill": "Inventory control",
+      "weight": 9.581,
+      "count": 5
+    },
+    {
+      "skill": "Quick problem solver",
+      "weight": 9.361,
+      "count": 3
+    }
+  ],
+  "CONSTRUCTION": [
+    {
+      "skill": "Communication",
+      "weight": 67.0,
+      "count": 67
+    },
+    {
+      "skill": "Project Management",
+      "weight": 45.0,
+      "count": 45
+    },
+    {
+      "skill": "Leadership",
+      "weight": 45.0,
+      "count": 45
+    },
+    {
+      "skill": "Excel",
+      "weight": 43.0,
+      "count": 43
+    },
+    {
+      "skill": "Sales",
+      "weight": 35.0,
+      "count": 35
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 32.0,
+      "count": 32
+    },
+    {
+      "skill": "Marketing",
+      "weight": 29.0,
+      "count": 29
+    },
+    {
+      "skill": "AutoCAD",
+      "weight": 18.21,
+      "count": 10
+    },
+    {
+      "skill": "budget",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "Accounting",
+      "weight": 17.0,
+      "count": 17
+    },
+    {
+      "skill": "HVAC",
+      "weight": 16.99,
+      "count": 7
+    },
+    {
+      "skill": "quality",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "Safety",
+      "weight": 15.901,
+      "count": 13
+    },
+    {
+      "skill": "Construction Management",
+      "weight": 15.601,
+      "count": 5
+    },
+    {
+      "skill": "office",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "safety",
+      "weight": 14.572,
+      "count": 14
+    },
+    {
+      "skill": "progress",
+      "weight": 14.084,
+      "count": 13
+    },
+    {
+      "skill": "inspection",
+      "weight": 13.857,
+      "count": 10
+    },
+    {
+      "skill": "scheduling",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "personnel",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "Word",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "building codes",
+      "weight": 12.481,
+      "count": 4
+    },
+    {
+      "skill": "plumbing",
+      "weight": 12.136,
+      "count": 5
+    },
+    {
+      "skill": "Microsoft Project",
+      "weight": 12.087,
+      "count": 8
+    },
+    {
+      "skill": "procurement",
+      "weight": 11.449,
+      "count": 11
+    },
+    {
+      "skill": "budgets",
+      "weight": 11.449,
+      "count": 11
+    },
+    {
+      "skill": "Cost control",
+      "weight": 11.365,
+      "count": 5
+    },
+    {
+      "skill": "policies",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "client",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "Outlook",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "painting",
+      "weight": 10.926,
+      "count": 6
+    },
+    {
+      "skill": "Subcontractor management",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "Project scheduling",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "Materials handling",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "Knowledgeable in construction safety",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "Construction Manager",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "QA",
+      "weight": 10.124,
+      "count": 7
+    },
+    {
+      "skill": "Engineer",
+      "weight": 10.124,
+      "count": 7
+    },
+    {
+      "skill": "Inspection",
+      "weight": 9.924,
+      "count": 6
+    },
+    {
+      "skill": "renovations",
+      "weight": 9.708,
+      "count": 4
+    }
+  ],
+  "CONSULTANT": [
+    {
+      "skill": "Sales",
+      "weight": 69.0,
+      "count": 69
+    },
+    {
+      "skill": "Communication",
+      "weight": 63.0,
+      "count": 63
+    },
+    {
+      "skill": "Project Management",
+      "weight": 53.0,
+      "count": 53
+    },
+    {
+      "skill": "Marketing",
+      "weight": 47.0,
+      "count": 47
+    },
+    {
+      "skill": "Leadership",
+      "weight": 47.0,
+      "count": 47
+    },
+    {
+      "skill": "Excel",
+      "weight": 44.0,
+      "count": 44
+    },
+    {
+      "skill": "Accounting",
+      "weight": 38.0,
+      "count": 38
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 37.0,
+      "count": 37
+    },
+    {
+      "skill": "SQL",
+      "weight": 33.835,
+      "count": 30
+    },
+    {
+      "skill": "clients",
+      "weight": 27.0,
+      "count": 27
+    },
+    {
+      "skill": "client",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "reporting",
+      "weight": 21.857,
+      "count": 21
+    },
+    {
+      "skill": "processes",
+      "weight": 20.0,
+      "count": 20
+    },
+    {
+      "skill": "policies",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "Oracle",
+      "weight": 18.735,
+      "count": 18
+    },
+    {
+      "skill": "Office",
+      "weight": 17.694,
+      "count": 17
+    },
+    {
+      "skill": "HTML",
+      "weight": 17.694,
+      "count": 17
+    },
+    {
+      "skill": "Financial Reporting",
+      "weight": 17.334,
+      "count": 16
+    },
+    {
+      "skill": "documentation",
+      "weight": 17.0,
+      "count": 17
+    },
+    {
+      "skill": "managing",
+      "weight": 16.653,
+      "count": 16
+    },
+    {
+      "skill": "MySQL",
+      "weight": 16.539,
+      "count": 10
+    },
+    {
+      "skill": "Citrix",
+      "weight": 16.539,
+      "count": 10
+    },
+    {
+      "skill": "quality",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "financial",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "Consulting",
+      "weight": 15.909,
+      "count": 11
+    },
+    {
+      "skill": "IP",
+      "weight": 15.606,
+      "count": 9
+    },
+    {
+      "skill": "Active Directory",
+      "weight": 15.606,
+      "count": 9
+    },
+    {
+      "skill": "Windows",
+      "weight": 15.267,
+      "count": 13
+    },
+    {
+      "skill": "ERP",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "VPN",
+      "weight": 14.976,
+      "count": 7
+    },
+    {
+      "skill": "Architect",
+      "weight": 14.976,
+      "count": 7
+    },
+    {
+      "skill": "JavaScript",
+      "weight": 14.614,
+      "count": 11
+    },
+    {
+      "skill": "strategy",
+      "weight": 14.572,
+      "count": 14
+    },
+    {
+      "skill": "Clients",
+      "weight": 14.572,
+      "count": 14
+    },
+    {
+      "skill": "C#",
+      "weight": 14.568,
+      "count": 8
+    },
+    {
+      "skill": "IBM",
+      "weight": 14.218,
+      "count": 9
+    },
+    {
+      "skill": "Linux",
+      "weight": 14.019,
+      "count": 11
+    },
+    {
+      "skill": "personnel",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "Access",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "access",
+      "weight": 13.534,
+      "count": 12
+    }
+  ],
+  "DESIGNER": [
+    {
+      "skill": "Communication",
+      "weight": 58.0,
+      "count": 58
+    },
+    {
+      "skill": "Sales",
+      "weight": 54.0,
+      "count": 54
+    },
+    {
+      "skill": "Marketing",
+      "weight": 39.0,
+      "count": 39
+    },
+    {
+      "skill": "Excel",
+      "weight": 37.0,
+      "count": 37
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 35.0,
+      "count": 35
+    },
+    {
+      "skill": "3D",
+      "weight": 34.094,
+      "count": 15
+    },
+    {
+      "skill": "Leadership",
+      "weight": 31.0,
+      "count": 31
+    },
+    {
+      "skill": "Illustrator",
+      "weight": 30.586,
+      "count": 24
+    },
+    {
+      "skill": "AutoCAD",
+      "weight": 27.315,
+      "count": 15
+    },
+    {
+      "skill": "HTML",
+      "weight": 23.939,
+      "count": 23
+    },
+    {
+      "skill": "Project Management",
+      "weight": 23.0,
+      "count": 23
+    },
+    {
+      "skill": "Adobe Creative Suite",
+      "weight": 22.73,
+      "count": 10
+    },
+    {
+      "skill": "clients",
+      "weight": 22.0,
+      "count": 22
+    },
+    {
+      "skill": "client",
+      "weight": 22.0,
+      "count": 22
+    },
+    {
+      "skill": "posters",
+      "weight": 21.844,
+      "count": 9
+    },
+    {
+      "skill": "sketching",
+      "weight": 21.154,
+      "count": 6
+    },
+    {
+      "skill": "Photoshop",
+      "weight": 19.964,
+      "count": 17
+    },
+    {
+      "skill": "Graphic",
+      "weight": 19.828,
+      "count": 7
+    },
+    {
+      "skill": "quality",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "InDesign",
+      "weight": 18.193,
+      "count": 11
+    },
+    {
+      "skill": "CSS",
+      "weight": 17.842,
+      "count": 14
+    },
+    {
+      "skill": "interior design",
+      "weight": 15.657,
+      "count": 6
+    },
+    {
+      "skill": "presentations",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "SolidWorks",
+      "weight": 14.563,
+      "count": 6
+    },
+    {
+      "skill": "Color",
+      "weight": 14.563,
+      "count": 6
+    },
+    {
+      "skill": "CAD",
+      "weight": 13.872,
+      "count": 8
+    },
+    {
+      "skill": "Adobe",
+      "weight": 13.534,
+      "count": 12
+    },
+    {
+      "skill": "designing",
+      "weight": 13.455,
+      "count": 11
+    },
+    {
+      "skill": "Acrobat",
+      "weight": 13.414,
+      "count": 7
+    },
+    {
+      "skill": "budget",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "Word",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "Dreamweaver",
+      "weight": 12.747,
+      "count": 7
+    },
+    {
+      "skill": "layout",
+      "weight": 12.639,
+      "count": 8
+    },
+    {
+      "skill": "Lighting",
+      "weight": 12.136,
+      "count": 5
+    },
+    {
+      "skill": "Graphic Design",
+      "weight": 12.136,
+      "count": 5
+    },
+    {
+      "skill": "Art",
+      "weight": 12.087,
+      "count": 8
+    },
+    {
+      "skill": "Adobe Photoshop",
+      "weight": 11.957,
+      "count": 9
+    },
+    {
+      "skill": "design",
+      "weight": 11.365,
+      "count": 5
+    },
+    {
+      "skill": "Layout",
+      "weight": 11.365,
+      "count": 5
+    },
+    {
+      "skill": "Maya",
+      "weight": 11.33,
+      "count": 4
+    }
+  ],
+  "DIGITAL-MEDIA": [
+    {
+      "skill": "Marketing",
+      "weight": 81.0,
+      "count": 81
+    },
+    {
+      "skill": "Sales",
+      "weight": 69.0,
+      "count": 69
+    },
+    {
+      "skill": "Communication",
+      "weight": 56.0,
+      "count": 56
+    },
+    {
+      "skill": "Leadership",
+      "weight": 35.0,
+      "count": 35
+    },
+    {
+      "skill": "Excel",
+      "weight": 32.0,
+      "count": 32
+    },
+    {
+      "skill": "Project Management",
+      "weight": 30.0,
+      "count": 30
+    },
+    {
+      "skill": "clients",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "content",
+      "weight": 25.94,
+      "count": 23
+    },
+    {
+      "skill": "HTML",
+      "weight": 24.98,
+      "count": 24
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 24.0,
+      "count": 24
+    },
+    {
+      "skill": "Google Analytics",
+      "weight": 22.995,
+      "count": 12
+    },
+    {
+      "skill": "client",
+      "weight": 21.0,
+      "count": 21
+    },
+    {
+      "skill": "budget",
+      "weight": 21.0,
+      "count": 21
+    },
+    {
+      "skill": "strategy",
+      "weight": 20.816,
+      "count": 20
+    },
+    {
+      "skill": "social media platforms",
+      "weight": 18.266,
+      "count": 7
+    },
+    {
+      "skill": "CSS",
+      "weight": 17.842,
+      "count": 14
+    },
+    {
+      "skill": "advertising",
+      "weight": 16.441,
+      "count": 14
+    },
+    {
+      "skill": "Illustrator",
+      "weight": 15.293,
+      "count": 12
+    },
+    {
+      "skill": "Photoshop",
+      "weight": 15.267,
+      "count": 13
+    },
+    {
+      "skill": "Accounting",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "managing",
+      "weight": 14.572,
+      "count": 14
+    },
+    {
+      "skill": "market",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "optimization",
+      "weight": 13.597,
+      "count": 9
+    },
+    {
+      "skill": "JavaScript",
+      "weight": 13.285,
+      "count": 10
+    },
+    {
+      "skill": "website",
+      "weight": 13.001,
+      "count": 12
+    },
+    {
+      "skill": "e-commerce",
+      "weight": 12.13,
+      "count": 6
+    },
+    {
+      "skill": "video",
+      "weight": 11.957,
+      "count": 9
+    },
+    {
+      "skill": "com",
+      "weight": 11.744,
+      "count": 10
+    },
+    {
+      "skill": "InDesign",
+      "weight": 11.577,
+      "count": 7
+    },
+    {
+      "skill": "marketing strategies",
+      "weight": 11.57,
+      "count": 8
+    },
+    {
+      "skill": "ads",
+      "weight": 11.498,
+      "count": 6
+    },
+    {
+      "skill": "reporting",
+      "weight": 11.449,
+      "count": 11
+    },
+    {
+      "skill": "marketing collateral",
+      "weight": 11.365,
+      "count": 5
+    },
+    {
+      "skill": "Film",
+      "weight": 11.365,
+      "count": 5
+    },
+    {
+      "skill": "Analytics",
+      "weight": 11.33,
+      "count": 4
+    },
+    {
+      "skill": "Advertising",
+      "weight": 11.085,
+      "count": 8
+    },
+    {
+      "skill": "image",
+      "weight": 11.059,
+      "count": 7
+    },
+    {
+      "skill": "TV",
+      "weight": 11.059,
+      "count": 7
+    },
+    {
+      "skill": "strategic",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "processes",
+      "weight": 11.0,
+      "count": 11
+    }
+  ],
+  "ENGINEERING": [
+    {
+      "skill": "Communication",
+      "weight": 59.0,
+      "count": 59
+    },
+    {
+      "skill": "Project Management",
+      "weight": 52.0,
+      "count": 52
+    },
+    {
+      "skill": "Leadership",
+      "weight": 49.0,
+      "count": 49
+    },
+    {
+      "skill": "AutoCAD",
+      "weight": 41.883,
+      "count": 23
+    },
+    {
+      "skill": "Excel",
+      "weight": 39.0,
+      "count": 39
+    },
+    {
+      "skill": "C++",
+      "weight": 30.556,
+      "count": 23
+    },
+    {
+      "skill": "quality",
+      "weight": 30.0,
+      "count": 30
+    },
+    {
+      "skill": "Sales",
+      "weight": 29.0,
+      "count": 29
+    },
+    {
+      "skill": "PLC",
+      "weight": 23.485,
+      "count": 9
+    },
+    {
+      "skill": "documentation",
+      "weight": 23.0,
+      "count": 23
+    },
+    {
+      "skill": "CAD",
+      "weight": 22.542,
+      "count": 13
+    },
+    {
+      "skill": "troubleshooting",
+      "weight": 22.171,
+      "count": 16
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 22.0,
+      "count": 22
+    },
+    {
+      "skill": "C#",
+      "weight": 21.852,
+      "count": 12
+    },
+    {
+      "skill": "schematics",
+      "weight": 21.844,
+      "count": 9
+    },
+    {
+      "skill": "Mechanical",
+      "weight": 21.394,
+      "count": 10
+    },
+    {
+      "skill": "CNC",
+      "weight": 20.876,
+      "count": 8
+    },
+    {
+      "skill": "HVAC",
+      "weight": 19.417,
+      "count": 8
+    },
+    {
+      "skill": "Java",
+      "weight": 19.117,
+      "count": 15
+    },
+    {
+      "skill": "Microsoft Office",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "automation",
+      "weight": 18.958,
+      "count": 12
+    },
+    {
+      "skill": "safety",
+      "weight": 18.735,
+      "count": 18
+    },
+    {
+      "skill": "functional",
+      "weight": 18.735,
+      "count": 18
+    },
+    {
+      "skill": "CLI",
+      "weight": 18.722,
+      "count": 6
+    },
+    {
+      "skill": "ANSYS",
+      "weight": 18.722,
+      "count": 6
+    },
+    {
+      "skill": "CI/CD",
+      "weight": 18.266,
+      "count": 7
+    },
+    {
+      "skill": "drawing",
+      "weight": 18.195,
+      "count": 9
+    },
+    {
+      "skill": "MATLAB",
+      "weight": 18.184,
+      "count": 8
+    },
+    {
+      "skill": "inspection",
+      "weight": 18.014,
+      "count": 13
+    },
+    {
+      "skill": "processes",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "Word",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "ERP",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "Linux",
+      "weight": 17.842,
+      "count": 14
+    },
+    {
+      "skill": "json",
+      "weight": 17.629,
+      "count": 5
+    },
+    {
+      "skill": "MFC",
+      "weight": 17.629,
+      "count": 5
+    },
+    {
+      "skill": "MB",
+      "weight": 17.629,
+      "count": 5
+    },
+    {
+      "skill": "ATL",
+      "weight": 17.629,
+      "count": 5
+    },
+    {
+      "skill": "Windows",
+      "weight": 17.615,
+      "count": 15
+    },
+    {
+      "skill": "Python",
+      "weight": 17.378,
+      "count": 11
+    },
+    {
+      "skill": "Engineer",
+      "weight": 17.355,
+      "count": 12
+    }
+  ],
+  "FINANCE": [
+    {
+      "skill": "Accounting",
+      "weight": 102.0,
+      "count": 102
+    },
+    {
+      "skill": "Sales",
+      "weight": 78.0,
+      "count": 78
+    },
+    {
+      "skill": "Excel",
+      "weight": 62.0,
+      "count": 62
+    },
+    {
+      "skill": "Communication",
+      "weight": 61.0,
+      "count": 61
+    },
+    {
+      "skill": "Financial Reporting",
+      "weight": 59.586,
+      "count": 55
+    },
+    {
+      "skill": "Leadership",
+      "weight": 51.0,
+      "count": 51
+    },
+    {
+      "skill": "Finance",
+      "weight": 50.149,
+      "count": 41
+    },
+    {
+      "skill": "Marketing",
+      "weight": 41.0,
+      "count": 41
+    },
+    {
+      "skill": "general ledger",
+      "weight": 38.326,
+      "count": 20
+    },
+    {
+      "skill": "reporting",
+      "weight": 36.429,
+      "count": 35
+    },
+    {
+      "skill": "Tax",
+      "weight": 36.41,
+      "count": 19
+    },
+    {
+      "skill": "financial",
+      "weight": 35.0,
+      "count": 35
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 35.0,
+      "count": 35
+    },
+    {
+      "skill": "Financial",
+      "weight": 33.213,
+      "count": 25
+    },
+    {
+      "skill": "budget",
+      "weight": 32.0,
+      "count": 32
+    },
+    {
+      "skill": "ERP",
+      "weight": 31.0,
+      "count": 31
+    },
+    {
+      "skill": "Balance Sheet",
+      "weight": 28.326,
+      "count": 10
+    },
+    {
+      "skill": "processes",
+      "weight": 28.0,
+      "count": 28
+    },
+    {
+      "skill": "budgets",
+      "weight": 27.061,
+      "count": 26
+    },
+    {
+      "skill": "Project Management",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "inventory",
+      "weight": 24.0,
+      "count": 24
+    },
+    {
+      "skill": "Oracle",
+      "weight": 23.939,
+      "count": 23
+    },
+    {
+      "skill": "Payroll",
+      "weight": 23.487,
+      "count": 20
+    },
+    {
+      "skill": "forecasting",
+      "weight": 22.313,
+      "count": 19
+    },
+    {
+      "skill": "documentation",
+      "weight": 22.0,
+      "count": 22
+    },
+    {
+      "skill": "Cash Flow",
+      "weight": 21.842,
+      "count": 7
+    },
+    {
+      "skill": "financial statements",
+      "weight": 21.694,
+      "count": 15
+    },
+    {
+      "skill": "balance sheet",
+      "weight": 21.394,
+      "count": 10
+    },
+    {
+      "skill": "Financial Statements",
+      "weight": 20.876,
+      "count": 8
+    },
+    {
+      "skill": "policies",
+      "weight": 20.0,
+      "count": 20
+    },
+    {
+      "skill": "client",
+      "weight": 20.0,
+      "count": 20
+    },
+    {
+      "skill": "Director",
+      "weight": 19.776,
+      "count": 19
+    },
+    {
+      "skill": "cash flow",
+      "weight": 19.641,
+      "count": 13
+    },
+    {
+      "skill": "payroll",
+      "weight": 19.173,
+      "count": 17
+    },
+    {
+      "skill": "General Ledger",
+      "weight": 19.163,
+      "count": 10
+    },
+    {
+      "skill": "clients",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "Word",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "Access",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "Forecasting",
+      "weight": 18.13,
+      "count": 12
+    },
+    {
+      "skill": "Budgeting",
+      "weight": 18.014,
+      "count": 13
+    }
+  ],
+  "FITNESS": [
+    {
+      "skill": "Sales",
+      "weight": 78.0,
+      "count": 78
+    },
+    {
+      "skill": "Communication",
+      "weight": 72.0,
+      "count": 72
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 66.0,
+      "count": 66
+    },
+    {
+      "skill": "Leadership",
+      "weight": 58.0,
+      "count": 58
+    },
+    {
+      "skill": "Marketing",
+      "weight": 49.0,
+      "count": 49
+    },
+    {
+      "skill": "Excel",
+      "weight": 32.0,
+      "count": 32
+    },
+    {
+      "skill": "clients",
+      "weight": 27.0,
+      "count": 27
+    },
+    {
+      "skill": "Accounting",
+      "weight": 24.0,
+      "count": 24
+    },
+    {
+      "skill": "policies",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "CPR",
+      "weight": 17.615,
+      "count": 15
+    },
+    {
+      "skill": "client",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "safety",
+      "weight": 15.612,
+      "count": 15
+    },
+    {
+      "skill": "Project Management",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "First Aid",
+      "weight": 14.218,
+      "count": 9
+    },
+    {
+      "skill": "scheduling",
+      "weight": 14.0,
+      "count": 14
+    },
+    {
+      "skill": "training programs",
+      "weight": 13.017,
+      "count": 9
+    },
+    {
+      "skill": "quality",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "processes",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "composition",
+      "weight": 12.136,
+      "count": 5
+    },
+    {
+      "skill": "Microsoft Word",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "payroll",
+      "weight": 11.278,
+      "count": 10
+    },
+    {
+      "skill": "personnel",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "inventory",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "financial",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "budget",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "seminars",
+      "weight": 10.569,
+      "count": 9
+    },
+    {
+      "skill": "Computer Proficient",
+      "weight": 10.438,
+      "count": 4
+    },
+    {
+      "skill": "administrative",
+      "weight": 10.408,
+      "count": 10
+    },
+    {
+      "skill": "office",
+      "weight": 10.0,
+      "count": 10
+    },
+    {
+      "skill": "contracts",
+      "weight": 10.0,
+      "count": 10
+    },
+    {
+      "skill": "Instructor",
+      "weight": 9.924,
+      "count": 6
+    },
+    {
+      "skill": "Coach",
+      "weight": 9.924,
+      "count": 6
+    },
+    {
+      "skill": "recruiting",
+      "weight": 9.785,
+      "count": 8
+    },
+    {
+      "skill": "billing",
+      "weight": 9.75,
+      "count": 9
+    },
+    {
+      "skill": "Payroll",
+      "weight": 9.395,
+      "count": 8
+    },
+    {
+      "skill": "benefits",
+      "weight": 9.023,
+      "count": 8
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 9.0,
+      "count": 9
+    },
+    {
+      "skill": "Outlook",
+      "weight": 9.0,
+      "count": 9
+    },
+    {
+      "skill": "general manager",
+      "weight": 8.498,
+      "count": 3
+    },
+    {
+      "skill": "managing",
+      "weight": 8.327,
+      "count": 8
+    }
+  ],
+  "HEALTHCARE": [
+    {
+      "skill": "Communication",
+      "weight": 72.0,
+      "count": 72
+    },
+    {
+      "skill": "Leadership",
+      "weight": 58.0,
+      "count": 58
+    },
+    {
+      "skill": "Sales",
+      "weight": 55.0,
+      "count": 55
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 54.0,
+      "count": 54
+    },
+    {
+      "skill": "Marketing",
+      "weight": 43.0,
+      "count": 43
+    },
+    {
+      "skill": "Excel",
+      "weight": 42.0,
+      "count": 42
+    },
+    {
+      "skill": "clients",
+      "weight": 30.0,
+      "count": 30
+    },
+    {
+      "skill": "Accounting",
+      "weight": 27.0,
+      "count": 27
+    },
+    {
+      "skill": "Project Management",
+      "weight": 24.0,
+      "count": 24
+    },
+    {
+      "skill": "client",
+      "weight": 23.0,
+      "count": 23
+    },
+    {
+      "skill": "reporting",
+      "weight": 20.816,
+      "count": 20
+    },
+    {
+      "skill": "quality",
+      "weight": 20.0,
+      "count": 20
+    },
+    {
+      "skill": "processes",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "scheduling",
+      "weight": 17.0,
+      "count": 17
+    },
+    {
+      "skill": "billing",
+      "weight": 16.251,
+      "count": 15
+    },
+    {
+      "skill": "policies",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "Microsoft Office",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "insurance",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "CMS",
+      "weight": 14.568,
+      "count": 8
+    },
+    {
+      "skill": "Patient-focused care",
+      "weight": 13.638,
+      "count": 6
+    },
+    {
+      "skill": "benefits",
+      "weight": 13.534,
+      "count": 12
+    },
+    {
+      "skill": "office",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "Insurance",
+      "weight": 12.918,
+      "count": 11
+    },
+    {
+      "skill": "managing",
+      "weight": 12.49,
+      "count": 12
+    },
+    {
+      "skill": "focus",
+      "weight": 12.49,
+      "count": 12
+    },
+    {
+      "skill": "Medicare",
+      "weight": 12.481,
+      "count": 4
+    },
+    {
+      "skill": "Microsoft Office Suite",
+      "weight": 12.406,
+      "count": 11
+    },
+    {
+      "skill": "Medical Records",
+      "weight": 12.136,
+      "count": 5
+    },
+    {
+      "skill": "HIPAA compliance",
+      "weight": 12.136,
+      "count": 5
+    },
+    {
+      "skill": "Coding",
+      "weight": 12.087,
+      "count": 8
+    },
+    {
+      "skill": "financial",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "Word",
+      "weight": 12.0,
+      "count": 12
+    },
+    {
+      "skill": "databases",
+      "weight": 11.917,
+      "count": 11
+    },
+    {
+      "skill": "Healthcare",
+      "weight": 11.498,
+      "count": 6
+    },
+    {
+      "skill": "Research",
+      "weight": 11.449,
+      "count": 11
+    },
+    {
+      "skill": "charts",
+      "weight": 11.278,
+      "count": 10
+    },
+    {
+      "skill": "Time management",
+      "weight": 11.278,
+      "count": 10
+    },
+    {
+      "skill": "documentation",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "forms",
+      "weight": 10.834,
+      "count": 10
+    },
+    {
+      "skill": "Quality Assurance",
+      "weight": 10.628,
+      "count": 8
+    }
+  ],
+  "HR": [
+    {
+      "skill": "Communication",
+      "weight": 71.0,
+      "count": 71
+    },
+    {
+      "skill": "HRIS",
+      "weight": 66.322,
+      "count": 31
+    },
+    {
+      "skill": "Excel",
+      "weight": 64.0,
+      "count": 64
+    },
+    {
+      "skill": "HR",
+      "weight": 58.503,
+      "count": 54
+    },
+    {
+      "skill": "Leadership",
+      "weight": 53.0,
+      "count": 53
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 48.0,
+      "count": 48
+    },
+    {
+      "skill": "Sales",
+      "weight": 44.0,
+      "count": 44
+    },
+    {
+      "skill": "benefits",
+      "weight": 40.602,
+      "count": 36
+    },
+    {
+      "skill": "policies",
+      "weight": 40.0,
+      "count": 40
+    },
+    {
+      "skill": "Recruitment",
+      "weight": 37.603,
+      "count": 26
+    },
+    {
+      "skill": "Human Resources",
+      "weight": 37.579,
+      "count": 32
+    },
+    {
+      "skill": "hiring",
+      "weight": 36.835,
+      "count": 34
+    },
+    {
+      "skill": "recruiting",
+      "weight": 36.694,
+      "count": 30
+    },
+    {
+      "skill": "personnel",
+      "weight": 36.0,
+      "count": 36
+    },
+    {
+      "skill": "Employee Relations",
+      "weight": 34.756,
+      "count": 22
+    },
+    {
+      "skill": "employee relations",
+      "weight": 34.231,
+      "count": 16
+    },
+    {
+      "skill": "Marketing",
+      "weight": 33.0,
+      "count": 33
+    },
+    {
+      "skill": "payroll",
+      "weight": 32.707,
+      "count": 29
+    },
+    {
+      "skill": "processes",
+      "weight": 31.0,
+      "count": 31
+    },
+    {
+      "skill": "Benefits",
+      "weight": 30.217,
+      "count": 20
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 29.0,
+      "count": 29
+    },
+    {
+      "skill": "Project Management",
+      "weight": 28.0,
+      "count": 28
+    },
+    {
+      "skill": "Performance Management",
+      "weight": 26.828,
+      "count": 14
+    },
+    {
+      "skill": "Word",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "Outlook",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "ERP",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "ADP",
+      "weight": 24.587,
+      "count": 17
+    },
+    {
+      "skill": "Payroll",
+      "weight": 23.487,
+      "count": 20
+    },
+    {
+      "skill": "Accounting",
+      "weight": 23.0,
+      "count": 23
+    },
+    {
+      "skill": "reporting",
+      "weight": 22.898,
+      "count": 22
+    },
+    {
+      "skill": "organizational",
+      "weight": 22.751,
+      "count": 21
+    },
+    {
+      "skill": "ADA",
+      "weight": 21.852,
+      "count": 12
+    },
+    {
+      "skill": "staffing",
+      "weight": 21.429,
+      "count": 19
+    },
+    {
+      "skill": "recruitment",
+      "weight": 21.429,
+      "count": 19
+    },
+    {
+      "skill": "benefits administration",
+      "weight": 20.876,
+      "count": 8
+    },
+    {
+      "skill": "office",
+      "weight": 20.0,
+      "count": 20
+    },
+    {
+      "skill": "labor relations",
+      "weight": 19.828,
+      "count": 7
+    },
+    {
+      "skill": "Organizational Development",
+      "weight": 19.255,
+      "count": 9
+    },
+    {
+      "skill": "Recruiting",
+      "weight": 19.117,
+      "count": 15
+    },
+    {
+      "skill": "performance management",
+      "weight": 19.074,
+      "count": 11
+    }
+  ],
+  "INFORMATION-TECHNOLOGY": [
+    {
+      "skill": "Communication",
+      "weight": 67.0,
+      "count": 67
+    },
+    {
+      "skill": "Project Management",
+      "weight": 63.0,
+      "count": 63
+    },
+    {
+      "skill": "Active Directory",
+      "weight": 55.487,
+      "count": 32
+    },
+    {
+      "skill": "SQL",
+      "weight": 55.264,
+      "count": 49
+    },
+    {
+      "skill": "Leadership",
+      "weight": 53.0,
+      "count": 53
+    },
+    {
+      "skill": "Linux",
+      "weight": 42.056,
+      "count": 33
+    },
+    {
+      "skill": "disaster recovery",
+      "weight": 40.563,
+      "count": 13
+    },
+    {
+      "skill": "Network",
+      "weight": 36.959,
+      "count": 29
+    },
+    {
+      "skill": "LAN",
+      "weight": 36.42,
+      "count": 20
+    },
+    {
+      "skill": "network",
+      "weight": 35.231,
+      "count": 30
+    },
+    {
+      "skill": "Sales",
+      "weight": 35.0,
+      "count": 35
+    },
+    {
+      "skill": "VPN",
+      "weight": 34.231,
+      "count": 16
+    },
+    {
+      "skill": "hardware",
+      "weight": 33.025,
+      "count": 27
+    },
+    {
+      "skill": "IP",
+      "weight": 32.945,
+      "count": 19
+    },
+    {
+      "skill": "ERP",
+      "weight": 32.0,
+      "count": 32
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 32.0,
+      "count": 32
+    },
+    {
+      "skill": "troubleshooting",
+      "weight": 31.87,
+      "count": 23
+    },
+    {
+      "skill": "servers",
+      "weight": 31.818,
+      "count": 22
+    },
+    {
+      "skill": "help desk",
+      "weight": 31.553,
+      "count": 13
+    },
+    {
+      "skill": "Microsoft Exchange",
+      "weight": 31.313,
+      "count": 12
+    },
+    {
+      "skill": "Information Technology",
+      "weight": 31.211,
+      "count": 18
+    },
+    {
+      "skill": "WAN",
+      "weight": 30.661,
+      "count": 16
+    },
+    {
+      "skill": "Excel",
+      "weight": 30.0,
+      "count": 30
+    },
+    {
+      "skill": "Symantec",
+      "weight": 29.549,
+      "count": 13
+    },
+    {
+      "skill": "Novell",
+      "weight": 29.549,
+      "count": 13
+    },
+    {
+      "skill": "Oracle",
+      "weight": 28.102,
+      "count": 27
+    },
+    {
+      "skill": "Cisco",
+      "weight": 27.195,
+      "count": 18
+    },
+    {
+      "skill": "Windows Server",
+      "weight": 26.698,
+      "count": 11
+    },
+    {
+      "skill": "Windows 7",
+      "weight": 26.328,
+      "count": 19
+    },
+    {
+      "skill": "upgrade",
+      "weight": 26.01,
+      "count": 15
+    },
+    {
+      "skill": "processes",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "Marketing",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "Windows",
+      "weight": 25.836,
+      "count": 22
+    },
+    {
+      "skill": "Hardware",
+      "weight": 25.277,
+      "count": 16
+    },
+    {
+      "skill": "policies",
+      "weight": 25.0,
+      "count": 25
+    },
+    {
+      "skill": "TCP",
+      "weight": 24.912,
+      "count": 13
+    },
+    {
+      "skill": "VoIP",
+      "weight": 24.271,
+      "count": 10
+    },
+    {
+      "skill": "A+",
+      "weight": 24.271,
+      "count": 10
+    },
+    {
+      "skill": "HTML",
+      "weight": 23.939,
+      "count": 23
+    },
+    {
+      "skill": "documentation",
+      "weight": 23.0,
+      "count": 23
+    }
+  ],
+  "PUBLIC-RELATIONS": [
+    {
+      "skill": "Marketing",
+      "weight": 97.0,
+      "count": 97
+    },
+    {
+      "skill": "Communication",
+      "weight": 89.0,
+      "count": 89
+    },
+    {
+      "skill": "Sales",
+      "weight": 66.0,
+      "count": 66
+    },
+    {
+      "skill": "Leadership",
+      "weight": 59.0,
+      "count": 59
+    },
+    {
+      "skill": "Excel",
+      "weight": 44.0,
+      "count": 44
+    },
+    {
+      "skill": "press releases",
+      "weight": 41.883,
+      "count": 23
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 41.0,
+      "count": 41
+    },
+    {
+      "skill": "Project Management",
+      "weight": 36.0,
+      "count": 36
+    },
+    {
+      "skill": "media relations",
+      "weight": 34.323,
+      "count": 11
+    },
+    {
+      "skill": "Public Relations",
+      "weight": 30.586,
+      "count": 24
+    },
+    {
+      "skill": "speeches",
+      "weight": 28.326,
+      "count": 10
+    },
+    {
+      "skill": "PR",
+      "weight": 27.744,
+      "count": 16
+    },
+    {
+      "skill": "clients",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "Media relations",
+      "weight": 24.962,
+      "count": 8
+    },
+    {
+      "skill": "advertising",
+      "weight": 22.313,
+      "count": 19
+    },
+    {
+      "skill": "press",
+      "weight": 21.501,
+      "count": 13
+    },
+    {
+      "skill": "publicity",
+      "weight": 19.255,
+      "count": 9
+    },
+    {
+      "skill": "client",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "Media Relations",
+      "weight": 18.184,
+      "count": 8
+    },
+    {
+      "skill": "Research",
+      "weight": 17.694,
+      "count": 17
+    },
+    {
+      "skill": "crisis communications",
+      "weight": 17.629,
+      "count": 5
+    },
+    {
+      "skill": "articles",
+      "weight": 17.355,
+      "count": 12
+    },
+    {
+      "skill": "Word",
+      "weight": 17.0,
+      "count": 17
+    },
+    {
+      "skill": "content",
+      "weight": 16.918,
+      "count": 15
+    },
+    {
+      "skill": "budget",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "Accounting",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "public relations",
+      "weight": 15.942,
+      "count": 12
+    },
+    {
+      "skill": "newsletter",
+      "weight": 15.798,
+      "count": 10
+    },
+    {
+      "skill": "brochures",
+      "weight": 15.798,
+      "count": 10
+    },
+    {
+      "skill": "TV",
+      "weight": 15.798,
+      "count": 10
+    },
+    {
+      "skill": "Crisis Management",
+      "weight": 15.601,
+      "count": 5
+    },
+    {
+      "skill": "presentations",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "Microsoft Office",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "messaging",
+      "weight": 14.568,
+      "count": 8
+    },
+    {
+      "skill": "radio",
+      "weight": 14.463,
+      "count": 10
+    },
+    {
+      "skill": "television",
+      "weight": 14.218,
+      "count": 9
+    },
+    {
+      "skill": "conferences",
+      "weight": 14.092,
+      "count": 12
+    },
+    {
+      "skill": "website",
+      "weight": 14.084,
+      "count": 13
+    },
+    {
+      "skill": "Advertising",
+      "weight": 13.857,
+      "count": 10
+    }
+  ],
+  "SALES": [
+    {
+      "skill": "Sales",
+      "weight": 116.0,
+      "count": 116
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 88.0,
+      "count": 88
+    },
+    {
+      "skill": "Communication",
+      "weight": 79.0,
+      "count": 79
+    },
+    {
+      "skill": "Marketing",
+      "weight": 54.0,
+      "count": 54
+    },
+    {
+      "skill": "Leadership",
+      "weight": 43.0,
+      "count": 43
+    },
+    {
+      "skill": "Excel",
+      "weight": 35.0,
+      "count": 35
+    },
+    {
+      "skill": "Accounting",
+      "weight": 18.0,
+      "count": 18
+    },
+    {
+      "skill": "credit",
+      "weight": 17.694,
+      "count": 17
+    },
+    {
+      "skill": "Project Management",
+      "weight": 17.0,
+      "count": 17
+    },
+    {
+      "skill": "inventory",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "Merchandising",
+      "weight": 15.798,
+      "count": 10
+    },
+    {
+      "skill": "policies",
+      "weight": 15.0,
+      "count": 15
+    },
+    {
+      "skill": "Sales expertise",
+      "weight": 14.103,
+      "count": 4
+    },
+    {
+      "skill": "quality",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "Retail sales",
+      "weight": 12.481,
+      "count": 4
+    },
+    {
+      "skill": "telephone",
+      "weight": 11.449,
+      "count": 11
+    },
+    {
+      "skill": "Inventory",
+      "weight": 11.449,
+      "count": 11
+    },
+    {
+      "skill": "Critical Thinking",
+      "weight": 11.059,
+      "count": 7
+    },
+    {
+      "skill": "clients",
+      "weight": 11.0,
+      "count": 11
+    },
+    {
+      "skill": "Creative problem solver",
+      "weight": 10.697,
+      "count": 5
+    },
+    {
+      "skill": "store merchandising",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "Quick learner",
+      "weight": 10.576,
+      "count": 7
+    },
+    {
+      "skill": "Listening",
+      "weight": 10.108,
+      "count": 5
+    },
+    {
+      "skill": "Of Sales",
+      "weight": 9.708,
+      "count": 4
+    },
+    {
+      "skill": "Cashier",
+      "weight": 9.581,
+      "count": 5
+    },
+    {
+      "skill": "selling",
+      "weight": 9.395,
+      "count": 8
+    },
+    {
+      "skill": "safety",
+      "weight": 9.367,
+      "count": 9
+    },
+    {
+      "skill": "typing speed",
+      "weight": 9.361,
+      "count": 3
+    },
+    {
+      "skill": "Retail Sales",
+      "weight": 9.3,
+      "count": 7
+    },
+    {
+      "skill": "cash register",
+      "weight": 9.065,
+      "count": 6
+    },
+    {
+      "skill": "office",
+      "weight": 9.0,
+      "count": 9
+    },
+    {
+      "skill": "client",
+      "weight": 9.0,
+      "count": 9
+    },
+    {
+      "skill": "POS",
+      "weight": 8.921,
+      "count": 7
+    },
+    {
+      "skill": "Computer literate",
+      "weight": 8.67,
+      "count": 5
+    },
+    {
+      "skill": "retail",
+      "weight": 8.667,
+      "count": 8
+    },
+    {
+      "skill": "closing",
+      "weight": 8.667,
+      "count": 8
+    },
+    {
+      "skill": "well organized",
+      "weight": 8.498,
+      "count": 3
+    },
+    {
+      "skill": "Negotiation",
+      "weight": 8.27,
+      "count": 5
+    },
+    {
+      "skill": "Dependable",
+      "weight": 8.27,
+      "count": 5
+    },
+    {
+      "skill": "shipping",
+      "weight": 8.22,
+      "count": 7
+    }
+  ],
+  "TEACHER": [
+    {
+      "skill": "Communication",
+      "weight": 63.0,
+      "count": 63
+    },
+    {
+      "skill": "Leadership",
+      "weight": 39.0,
+      "count": 39
+    },
+    {
+      "skill": "Excel",
+      "weight": 28.0,
+      "count": 28
+    },
+    {
+      "skill": "lesson plans",
+      "weight": 27.813,
+      "count": 13
+    },
+    {
+      "skill": "Customer Service",
+      "weight": 26.0,
+      "count": 26
+    },
+    {
+      "skill": "Sales",
+      "weight": 24.0,
+      "count": 24
+    },
+    {
+      "skill": "Teacher",
+      "weight": 23.534,
+      "count": 11
+    },
+    {
+      "skill": "teacher",
+      "weight": 20.538,
+      "count": 13
+    },
+    {
+      "skill": "Marketing",
+      "weight": 19.0,
+      "count": 19
+    },
+    {
+      "skill": "Classroom Management",
+      "weight": 18.722,
+      "count": 6
+    },
+    {
+      "skill": "Lesson planning",
+      "weight": 17.629,
+      "count": 5
+    },
+    {
+      "skill": "instruction",
+      "weight": 17.615,
+      "count": 15
+    },
+    {
+      "skill": "teaching",
+      "weight": 17.271,
+      "count": 13
+    },
+    {
+      "skill": "progress",
+      "weight": 16.251,
+      "count": 15
+    },
+    {
+      "skill": "PowerPoint",
+      "weight": 16.0,
+      "count": 16
+    },
+    {
+      "skill": "Teaching",
+      "weight": 15.901,
+      "count": 13
+    },
+    {
+      "skill": "Mathematics",
+      "weight": 13.414,
+      "count": 7
+    },
+    {
+      "skill": "academic",
+      "weight": 13.285,
+      "count": 10
+    },
+    {
+      "skill": "Microsoft Office",
+      "weight": 13.0,
+      "count": 13
+    },
+    {
+      "skill": "conferences",
+      "weight": 12.918,
+      "count": 11
+    },
+    {
+      "skill": "Math",
+      "weight": 12.837,
+      "count": 6
+    },
+    {
+      "skill": "lesson planning",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "Positive learning environment",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "Classroom discipline",
+      "weight": 10.577,
+      "count": 3
+    },
+    {
+      "skill": "Accounting",
+      "weight": 10.0,
+      "count": 10
+    },
+    {
+      "skill": "tutoring",
+      "weight": 9.708,
+      "count": 4
+    },
+    {
+      "skill": "Classroom management",
+      "weight": 9.361,
+      "count": 3
+    },
+    {
+      "skill": "policies",
+      "weight": 9.0,
+      "count": 9
+    },
+    {
+      "skill": "Word",
+      "weight": 9.0,
+      "count": 9
+    },
+    {
+      "skill": "Outlook",
+      "weight": 9.0,
+      "count": 9
+    },
+    {
+      "skill": "Spring Boot",
+      "weight": 8.667,
+      "count": 8
+    },
+    {
+      "skill": "CPR",
+      "weight": 8.22,
+      "count": 7
+    },
+    {
+      "skill": "Workshops",
+      "weight": 7.665,
+      "count": 4
+    },
+    {
+      "skill": "Educator",
+      "weight": 7.281,
+      "count": 3
+    },
+    {
+      "skill": "Curriculum Development",
+      "weight": 7.281,
+      "count": 3
+    },
+    {
+      "skill": "Compliance",
+      "weight": 7.281,
+      "count": 3
+    },
+    {
+      "skill": "Mediation and advocacy talent",
+      "weight": 7.051,
+      "count": 2
+    },
+    {
+      "skill": "Infinite Campus",
+      "weight": 7.051,
+      "count": 2
+    },
+    {
+      "skill": "Individualized care",
+      "weight": 7.051,
+      "count": 2
+    },
+    {
+      "skill": "IEP familiarity",
+      "weight": 7.051,
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "model": "hist_gradient_boosting_classifier",
+  "samples_train": 5958,
+  "samples_test": 1491,
+  "positive_rate_test": 0.6231,
+  "accuracy": 0.9993,
+  "precision": 1.0,
+  "recall": 0.9989,
+  "f1": 0.9995,
+  "roc_auc": 1.0
+}

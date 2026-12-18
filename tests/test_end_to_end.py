@@ -1,10 +1,14 @@
+import tempfile
 import unittest
 from pathlib import Path
 
 from fastapi.testclient import TestClient
+from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker
 
 from ai.inference.analyzer import analyze_resume_text
 from ai.preprocessing.resume_parser import parse_resume_file, parse_resume_text
+from backend.app.database.session import Base, get_db
 from backend.app.main import app
 
 
@@ -34,6 +38,24 @@ Docker, Kubernetes, Redis, and AWS to build scalable microservices.
 
 
 class TestResumePipelineAndAPI(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls._tmp_dir = tempfile.TemporaryDirectory()
+        cls._db_path = Path(cls._tmp_dir.name) / "test_e2e.db"
+        cls._engine = create_engine(
+            f"sqlite:///{cls._db_path}",
+            connect_args={"check_same_thread": False},
+        )
+        cls._SessionLocal = sessionmaker(
+            autocommit=False, autoflush=False, bind=cls._engine
+        )
+        Base.metadata.create_all(bind=cls._engine)
+
+    @classmethod
+    def tearDownClass(cls) -> None:
+        cls._engine.dispose()
+        cls._tmp_dir.cleanup()
+
     def test_parse_resume_text(self) -> None:
         parsed = parse_resume_text(SAMPLE_RESUME)
         self.assertEqual(parsed["email"], "john.doe@example.com")
@@ -56,30 +78,45 @@ class TestResumePipelineAndAPI(unittest.TestCase):
         self.assertGreater(parsed["word_count"], 20)
 
     def test_fastapi_endpoints(self) -> None:
-        client = TestClient(app)
-        health = client.get("/health")
-        self.assertEqual(health.status_code, 200)
-        self.assertEqual(health.json(), {"status": "ok"})
+        def _override_get_db():
+            db = self._SessionLocal()
+            try:
+                yield db
+            finally:
+                db.close()
 
-        resp = client.post(
-            "/api/v1/analyze/text",
-            json={"resume_text": SAMPLE_RESUME, "job_description": SAMPLE_JD},
-        )
-        self.assertEqual(resp.status_code, 200)
-        body = resp.json()
-        self.assertIn("resume_score", body)
-        self.assertIn("ats_score", body)
-        self.assertIn("predicted_categories", body)
-        self.assertGreater(len(body["predicted_categories"]), 0)
+        prev_override = app.dependency_overrides.get(get_db)
+        app.dependency_overrides[get_db] = _override_get_db
+        try:
+            client = TestClient(app)
+            health = client.get("/health")
+            self.assertEqual(health.status_code, 200)
+            self.assertEqual(health.json(), {"status": "ok"})
 
-        sample_pdf = next(Path("ai/datasets/raw/resumes").rglob("*.pdf"))
-        with sample_pdf.open("rb") as fh:
-            upload_resp = client.post(
-                "/api/v1/analyze/file",
-                files={"file": (sample_pdf.name, fh, "application/pdf")},
+            resp = client.post(
+                "/api/v1/analyze/text",
+                json={"resume_text": SAMPLE_RESUME, "job_description": SAMPLE_JD},
             )
-        self.assertEqual(upload_resp.status_code, 200)
-        self.assertIn("resume_score", upload_resp.json())
+            self.assertEqual(resp.status_code, 200)
+            body = resp.json()
+            self.assertIn("resume_score", body)
+            self.assertIn("ats_score", body)
+            self.assertIn("predicted_categories", body)
+            self.assertGreater(len(body["predicted_categories"]), 0)
+
+            sample_pdf = next(Path("ai/datasets/raw/resumes").rglob("*.pdf"))
+            with sample_pdf.open("rb") as fh:
+                upload_resp = client.post(
+                    "/api/v1/analyze/file",
+                    files={"file": (sample_pdf.name, fh, "application/pdf")},
+                )
+            self.assertEqual(upload_resp.status_code, 200)
+            self.assertIn("resume_score", upload_resp.json())
+        finally:
+            if prev_override is not None:
+                app.dependency_overrides[get_db] = prev_override
+            else:
+                app.dependency_overrides.pop(get_db, None)
 
 
 if __name__ == "__main__":

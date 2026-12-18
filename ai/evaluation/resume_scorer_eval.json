@@ -1,0 +1,20 @@
+{
+  "model": "hist_gradient_boosting",
+  "samples_train": 5958,
+  "samples_test": 1491,
+  "mae": 0.5991,
+  "rmse": 0.996,
+  "r2": 0.998,
+  "candidate_comparison": {
+    "hist_gradient_boosting": {
+      "mae": 0.5991,
+      "rmse": 0.996,
+      "r2": 0.998
+    },
+    "random_forest": {
+      "mae": 1.4279,
+      "rmse": 2.1278,
+      "r2": 0.9909
+    }
+  }
+}

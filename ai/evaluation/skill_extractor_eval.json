@@ -1,0 +1,36 @@
+{
+  "model": "soft_voting_ensemble",
+  "positive_samples": 2820,
+  "negative_samples": 2820,
+  "samples_train": 4512,
+  "samples_test": 1128,
+  "taxonomy_categories": 24,
+  "accuracy": 0.9176,
+  "precision": 0.8932,
+  "recall": 0.9486,
+  "f1": 0.92,
+  "roc_auc": 0.9739,
+  "candidate_comparison": {
+    "logistic_regression": {
+      "accuracy": 0.9158,
+      "precision": 0.8915,
+      "recall": 0.9468,
+      "f1": 0.9183,
+      "roc_auc": 0.973
+    },
+    "calibrated_linear_svc": {
+      "accuracy": 0.9176,
+      "precision": 0.8971,
+      "recall": 0.9433,
+      "f1": 0.9196,
+      "roc_auc": 0.9741
+    },
+    "soft_voting_ensemble": {
+      "accuracy": 0.9176,
+      "precision": 0.8932,
+      "recall": 0.9486,
+      "f1": 0.92,
+      "roc_auc": 0.9739
+    }
+  }
+}

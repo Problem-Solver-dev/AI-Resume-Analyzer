@@ -1,0 +1,127 @@
+{
+  "resume_classifier": {
+    "model": "calibrated_ridge",
+    "samples_total": 2483,
+    "samples_train": 1986,
+    "samples_test": 497,
+    "num_classes": 24,
+    "accuracy": 0.7948,
+    "top3_accuracy": 0.8753,
+    "macro_f1": 0.7433,
+    "weighted_f1": 0.7917,
+    "candidate_comparison": {
+      "calibrated_ridge": {
+        "accuracy": 0.7948,
+        "top3_accuracy": 0.8753,
+        "macro_f1": 0.7433,
+        "weighted_f1": 0.7917
+      },
+      "calibrated_linear_svc": {
+        "accuracy": 0.7928,
+        "top3_accuracy": 0.8732,
+        "macro_f1": 0.7405,
+        "weighted_f1": 0.789
+      },
+      "ridge_svc_lr_ensemble": {
+        "accuracy": 0.7928,
+        "top3_accuracy": 0.8732,
+        "macro_f1": 0.7402,
+        "weighted_f1": 0.7886
+      }
+    }
+  },
+  "skill_extractor": {
+    "model": "soft_voting_ensemble",
+    "positive_samples": 2820,
+    "negative_samples": 2820,
+    "samples_train": 4512,
+    "samples_test": 1128,
+    "taxonomy_categories": 24,
+    "accuracy": 0.9176,
+    "precision": 0.8932,
+    "recall": 0.9486,
+    "f1": 0.92,
+    "roc_auc": 0.9739,
+    "candidate_comparison": {
+      "logistic_regression": {
+        "accuracy": 0.9158,
+        "precision": 0.8915,
+        "recall": 0.9468,
+        "f1": 0.9183,
+        "roc_auc": 0.973
+      },
+      "calibrated_linear_svc": {
+        "accuracy": 0.9176,
+        "precision": 0.8971,
+        "recall": 0.9433,
+        "f1": 0.9196,
+        "roc_auc": 0.9741
+      },
+      "soft_voting_ensemble": {
+        "accuracy": 0.9176,
+        "precision": 0.8932,
+        "recall": 0.9486,
+        "f1": 0.92,
+        "roc_auc": 0.9739
+      }
+    }
+  },
+  "resume_scorer": {
+    "model": "hist_gradient_boosting",
+    "samples_train": 5958,
+    "samples_test": 1491,
+    "mae": 0.5991,
+    "rmse": 0.996,
+    "r2": 0.998,
+    "candidate_comparison": {
+      "hist_gradient_boosting": {
+        "mae": 0.5991,
+        "rmse": 0.996,
+        "r2": 0.998
+      },
+      "random_forest": {
+        "mae": 1.4279,
+        "rmse": 2.1278,
+        "r2": 0.9909
+      }
+    }
+  },
+  "ats_predictor": {
+    "model": "hist_gradient_boosting_classifier",
+    "samples_train": 5958,
+    "samples_test": 1491,
+    "positive_rate_test": 0.6231,
+    "accuracy": 0.9993,
+    "precision": 1.0,
+    "recall": 0.9989,
+    "f1": 0.9995,
+    "roc_auc": 1.0
+  },
+  "job_matcher": {
+    "model": "pytorch_siamese_job_matcher",
+    "pairs_train": 11916,
+    "pairs_test": 2982,
+    "mae": 0.0722,
+    "pearson_r": 0.838,
+    "pairwise_ranking_auc": 0.9225
+  },
+  "recommendation_engine": {
+    "model": "hybrid_cooccurrence_recommendation_engine",
+    "evaluated_test_resumes": 395,
+    "skill_recall_at_10": 0.6987,
+    "skill_recall_at_20": 0.8949,
+    "learned_impact_weights": {
+      "add_email": 1.548,
+      "add_phone": 3.038,
+      "add_profile_links": 1.154,
+      "add_summary": 4.787,
+      "add_skills_section": 7.217,
+      "add_experience": 7.041,
+      "add_education": 4.227,
+      "add_metrics": 7.243,
+      "add_action_verbs": 2.213,
+      "fix_grammar": 2.525,
+      "adjust_length": 2.763
+    }
+  }
+}

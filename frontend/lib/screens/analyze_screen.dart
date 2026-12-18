@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:frontend/models/analysis_result.dart';
+import 'package:frontend/models/ats_models.dart';
 import 'package:frontend/services/api_service.dart';
+import 'package:frontend/services/file_helper.dart';
+import 'package:frontend/theme/app_theme.dart';
+import 'package:frontend/widgets/analysis_results_view.dart';
 
 class AnalyzeScreen extends StatefulWidget {
   const AnalyzeScreen({
@@ -8,11 +12,13 @@ class AnalyzeScreen extends StatefulWidget {
     required this.apiService,
     required this.onResultAdded,
     this.initialResult,
+    this.onQueueUpdated,
   });
 
   final ResumeApiService apiService;
   final ValueChanged<AnalysisResult> onResultAdded;
   final AnalysisResult? initialResult;
+  final ValueChanged<List<ProcessingQueueItem>>? onQueueUpdated;
 
   @override
   State<AnalyzeScreen> createState() => _AnalyzeScreenState();
@@ -23,15 +29,22 @@ class _AnalyzeScreenState extends State<AnalyzeScreen> {
   final _resumeTextController = TextEditingController();
   final _jdController = TextEditingController();
 
-  bool _useFileMode = false;
+  bool _useFileMode = true;
   bool _isLoading = false;
+  bool _isExportingPdf = false;
   String? _errorMessage;
   AnalysisResult? _result;
+
+  List<JobPosting> _jobs = const [];
+  int? _selectedJobId;
+  List<String> _selectedFiles = const [];
+  List<ProcessingQueueItem> _batchQueue = const [];
 
   @override
   void initState() {
     super.initState();
     _result = widget.initialResult;
+    _loadJobs();
   }
 
   @override
@@ -51,6 +64,45 @@ class _AnalyzeScreenState extends State<AnalyzeScreen> {
     super.dispose();
   }
 
+  Future<void> _loadJobs() async {
+    try {
+      final jobs = await widget.apiService.getJobs();
+      if (!mounted) return;
+      setState(() {
+        _jobs = jobs;
+      });
+    } catch (_) {}
+  }
+
+  JobPosting? get _selectedJob {
+    if (_selectedJobId == null) return null;
+    for (final j in _jobs) {
+      if (j.id == _selectedJobId) return j;
+    }
+    return null;
+  }
+
+  void _emitQueue(List<ProcessingQueueItem> queue) {
+    _batchQueue = queue;
+    widget.onQueueUpdated?.call(List<ProcessingQueueItem>.unmodifiable(queue));
+  }
+
+  Future<void> _browseFiles() async {
+    final chosen = await pickResumeFilePaths();
+    if (!mounted || chosen.isEmpty) return;
+    setState(() {
+      _selectedFiles = chosen;
+      _filePathController.text =
+          chosen.length == 1 ? chosen.first : '${chosen.length} files selected';
+    });
+  }
+
+  String _basename(String path) {
+    final normalized = path.replaceAll('\\', '/');
+    final idx = normalized.lastIndexOf('/');
+    return idx >= 0 ? normalized.substring(idx + 1) : path;
+  }
+
   Future<void> _runAnalysis() async {
     setState(() {
       _isLoading = true;
@@ -58,31 +110,102 @@ class _AnalyzeScreenState extends State<AnalyzeScreen> {
     });
 
     try {
-      final jd = _jdController.text;
-      final AnalysisResult res;
+      final jd = _jdController.text.trim();
+      final jobId = _selectedJobId;
+
       if (_useFileMode) {
-        if (_filePathController.text.trim().isEmpty) {
-          throw Exception('Please enter a PDF or TXT file path.');
+        final paths = _selectedFiles.isNotEmpty
+            ? _selectedFiles
+            : (_filePathController.text.trim().isNotEmpty
+                ? [_filePathController.text.trim()]
+                : const <String>[]);
+        if (paths.isEmpty) {
+          throw Exception('Please choose one or more PDF, DOCX, or TXT files.');
         }
-        res = await widget.apiService.analyzeFile(
-          filePath: _filePathController.text,
-          jobDescription: jd,
-        );
+
+        final queue = [
+          for (int i = 0; i < paths.length; i++)
+            ProcessingQueueItem(
+              id: '${DateTime.now().microsecondsSinceEpoch}_$i',
+              fileName: _basename(paths[i]),
+              status: 'queued',
+            ),
+        ];
+        setState(() {
+          _emitQueue(queue);
+        });
+
+        AnalysisResult? lastResult;
+        int succeeded = 0;
+        for (int i = 0; i < paths.length; i++) {
+          final updated = List<ProcessingQueueItem>.from(_batchQueue);
+          updated[i] = updated[i].copyWith(status: 'processing');
+          if (mounted) {
+            setState(() {
+              _emitQueue(updated);
+            });
+          }
+          try {
+            final res = await widget.apiService.analyzeFile(
+              filePath: paths[i],
+              jobDescription: jd.isEmpty ? null : jd,
+              jobPostingId: jobId,
+            );
+            lastResult = res;
+            succeeded++;
+            final doneList = List<ProcessingQueueItem>.from(_batchQueue);
+            doneList[i] = doneList[i].copyWith(status: 'completed');
+            if (mounted) {
+              setState(() {
+                _result = res;
+                _emitQueue(doneList);
+              });
+            }
+            widget.onResultAdded(res);
+          } catch (err) {
+            final failList = List<ProcessingQueueItem>.from(_batchQueue);
+            failList[i] = failList[i].copyWith(
+              status: 'failed',
+              errorMessage: err.toString(),
+            );
+            if (mounted) {
+              setState(() {
+                _emitQueue(failList);
+              });
+            }
+          }
+        }
+
+        if (!mounted) return;
+        if (succeeded == 0 && paths.isNotEmpty) {
+          setState(() {
+            _errorMessage = _batchQueue.first.errorMessage ?? 'Analysis failed.';
+          });
+        } else if (paths.length > 1 && lastResult != null) {
+          ScaffoldMessenger.of(context).showSnackBar(
+            SnackBar(
+              content: Text('Completed $succeeded of ${paths.length} resumes.'),
+            ),
+          );
+        }
+        setState(() {
+          _selectedFiles = const [];
+        });
       } else {
         if (_resumeTextController.text.trim().length < 20) {
           throw Exception('Please paste at least 20 characters of resume text.');
         }
-        res = await widget.apiService.analyzeText(
+        final res = await widget.apiService.analyzeText(
           resumeText: _resumeTextController.text,
-          jobDescription: jd,
+          jobDescription: jd.isEmpty ? null : jd,
+          jobPostingId: jobId,
         );
+        if (!mounted) return;
+        setState(() {
+          _result = res;
+        });
+        widget.onResultAdded(res);
       }
-
-      if (!mounted) return;
-      setState(() {
-        _result = res;
-      });
-      widget.onResultAdded(res);
     } catch (e) {
       if (!mounted) return;
       setState(() {
@@ -97,61 +220,241 @@ class _AnalyzeScreenState extends State<AnalyzeScreen> {
     }
   }
 
+  Future<void> _exportPdfReport() async {
+    final analysisId = _result?.analysisId;
+    if (analysisId == null) return;
+    setState(() {
+      _isExportingPdf = true;
+    });
+    try {
+      final bytes = await widget.apiService.downloadPdfReport(analysisId);
+      final savedPath = await savePdfBytes(bytes, analysisId);
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text('PDF report saved to $savedPath'),
+          action: SnackBarAction(
+            label: 'Open',
+            onPressed: () => openFileExternally(savedPath),
+          ),
+        ),
+      );
+    } catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Failed to download PDF: $e')),
+      );
+    } finally {
+      if (mounted) {
+        setState(() {
+          _isExportingPdf = false;
+        });
+      }
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final tokens = AppColorTokens.of(context);
+    final selectedJob = _selectedJob;
+
     return SingleChildScrollView(
       padding: const EdgeInsets.all(20),
       child: Center(
         child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 1000),
+          constraints: const BoxConstraints(maxWidth: 1120),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              Wrap(
+                alignment: WrapAlignment.spaceBetween,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                spacing: 12,
+                runSpacing: 12,
+                children: [
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'Resume Analyzer',
+                        style: theme.textTheme.headlineSmall?.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        'Upload and analyze resumes with AI-powered insights.',
+                        style: TextStyle(color: tokens.textSecondary),
+                      ),
+                    ],
+                  ),
+                  if (_jobs.isNotEmpty)
+                    SizedBox(
+                      width: 260,
+                      child: DropdownButtonFormField<int?>(
+                        initialValue: _selectedJobId,
+                        isExpanded: true,
+                        decoration: const InputDecoration(
+                          labelText: 'Target Job Profile',
+                          contentPadding: EdgeInsets.symmetric(
+                            horizontal: 12,
+                            vertical: 10,
+                          ),
+                        ),
+                        items: [
+                          const DropdownMenuItem<int?>(
+                            value: null,
+                            child: Text('General / Custom JD'),
+                          ),
+                          ..._jobs.map(
+                            (j) => DropdownMenuItem<int?>(
+                              value: j.id,
+                              child: Text(
+                                j.title,
+                                overflow: TextOverflow.ellipsis,
+                              ),
+                            ),
+                          ),
+                        ],
+                        onChanged: _isLoading
+                            ? null
+                            : (val) {
+                                setState(() {
+                                  _selectedJobId = val;
+                                });
+                              },
+                      ),
+                    ),
+                ],
+              ),
+              const SizedBox(height: 18),
               Card(
                 child: Padding(
                   padding: const EdgeInsets.all(20),
                   child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      Row(
+                      Wrap(
+                        alignment: WrapAlignment.spaceBetween,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        spacing: 12,
+                        runSpacing: 12,
                         children: [
                           Text(
                             'Resume Input',
-                            style: theme.textTheme.titleLarge,
+                            style: theme.textTheme.titleMedium?.copyWith(
+                              fontWeight: FontWeight.w600,
+                            ),
                           ),
-                          const Spacer(),
                           SegmentedButton<bool>(
                             segments: const [
+                              ButtonSegment(
+                                value: true,
+                                label: Text('Upload Files'),
+                                icon: Icon(Icons.upload_file),
+                              ),
                               ButtonSegment(
                                 value: false,
                                 label: Text('Paste Text'),
                                 icon: Icon(Icons.notes),
                               ),
-                              ButtonSegment(
-                                value: true,
-                                label: Text('File Path'),
-                                icon: Icon(Icons.upload_file),
-                              ),
                             ],
                             selected: {_useFileMode},
-                            onSelectionChanged: (values) {
-                              setState(() {
-                                _useFileMode = values.first;
-                              });
-                            },
+                            onSelectionChanged: _isLoading
+                                ? null
+                                : (values) {
+                                    setState(() {
+                                      _useFileMode = values.first;
+                                    });
+                                  },
                           ),
                         ],
                       ),
                       const SizedBox(height: 16),
                       if (_useFileMode)
-                        TextField(
-                          controller: _filePathController,
-                          decoration: const InputDecoration(
-                            labelText: 'Resume PDF or TXT Path',
-                            hintText:
-                                r'C:\Project\App\AI-Resume_Analyzer\ai\datasets\raw\resumes\ACCOUNTANT\10554236.pdf',
-                            border: OutlineInputBorder(),
+                        Container(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 20,
+                            vertical: 28,
+                          ),
+                          decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(14),
+                            border: Border.all(
+                              color: tokens.accentPrimary.withValues(alpha: 0.45),
+                              width: 1.4,
+                            ),
+                            gradient: LinearGradient(
+                              begin: Alignment.topLeft,
+                              end: Alignment.bottomRight,
+                              colors: [
+                                tokens.accentPrimary.withValues(alpha: 0.08),
+                                tokens.accentSecondary.withValues(alpha: 0.06),
+                              ],
+                            ),
+                          ),
+                          child: Column(
+                            children: [
+                              Icon(
+                                Icons.upload_rounded,
+                                size: 38,
+                                color: tokens.accentPrimary,
+                              ),
+                              const SizedBox(height: 10),
+                              Text(
+                                'Upload Resume Files',
+                                style: theme.textTheme.titleMedium?.copyWith(
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
+                              const SizedBox(height: 4),
+                              Text(
+                                'Supports PDF, DOC, DOCX, and TXT • Batch upload supported',
+                                style: TextStyle(
+                                  fontSize: 12.5,
+                                  color: tokens.textSecondary,
+                                ),
+                                textAlign: TextAlign.center,
+                              ),
+                              const SizedBox(height: 14),
+                              Wrap(
+                                spacing: 10,
+                                runSpacing: 8,
+                                alignment: WrapAlignment.center,
+                                children: [
+                                  FilledButton.icon(
+                                    onPressed: _isLoading ? null : _browseFiles,
+                                    icon: const Icon(Icons.folder_open, size: 18),
+                                    label: const Text('Choose Files'),
+                                  ),
+                                  if (_selectedFiles.isNotEmpty)
+                                    TextButton(
+                                      onPressed: _isLoading
+                                          ? null
+                                          : () {
+                                              setState(() {
+                                                _selectedFiles = const [];
+                                                _filePathController.clear();
+                                              });
+                                            },
+                                      child: const Text('Clear'),
+                                    ),
+                                ],
+                              ),
+                              const SizedBox(height: 14),
+                              TextField(
+                                controller: _filePathController,
+                                onChanged: (_) {
+                                  if (_selectedFiles.isNotEmpty) {
+                                    setState(() => _selectedFiles = const []);
+                                  }
+                                },
+                                decoration: const InputDecoration(
+                                  labelText: 'Selected File Path(s)',
+                                  hintText: 'Choose files above or paste a file path...',
+                                ),
+                              ),
+                            ],
                           ),
                         )
                       else
@@ -161,28 +464,120 @@ class _AnalyzeScreenState extends State<AnalyzeScreen> {
                           decoration: const InputDecoration(
                             labelText: 'Paste Resume Text',
                             hintText:
-                                'Paste your resume content here (Summary, Skills, Experience, Education)...',
-                            border: OutlineInputBorder(),
+                                'Paste resume content (Summary, Skills, Experience, Education)...',
                           ),
                         ),
-                      const SizedBox(height: 16),
+                      if (selectedJob != null) ...[
+                        const SizedBox(height: 14),
+                        Container(
+                          padding: const EdgeInsets.all(12),
+                          decoration: BoxDecoration(
+                            color: tokens.inputFill,
+                            borderRadius: BorderRadius.circular(10),
+                            border: Border.all(color: tokens.border),
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                'Matching against: ${selectedJob.title} (${selectedJob.experienceLevel})',
+                                style: TextStyle(
+                                  fontWeight: FontWeight.w600,
+                                  color: tokens.textPrimary,
+                                  fontSize: 13,
+                                ),
+                              ),
+                              if (selectedJob.requiredSkills.isNotEmpty) ...[
+                                const SizedBox(height: 6),
+                                Wrap(
+                                  spacing: 6,
+                                  runSpacing: 6,
+                                  children: selectedJob.requiredSkills
+                                      .map(
+                                        (s) => Container(
+                                          padding: const EdgeInsets.symmetric(
+                                            horizontal: 8,
+                                            vertical: 3,
+                                          ),
+                                          decoration: BoxDecoration(
+                                            color: tokens.accentPrimary
+                                                .withValues(alpha: 0.16),
+                                            borderRadius: BorderRadius.circular(8),
+                                          ),
+                                          child: Text(
+                                            s,
+                                            style: TextStyle(
+                                              fontSize: 11.5,
+                                              color: tokens.accentPrimary,
+                                              fontWeight: FontWeight.w500,
+                                            ),
+                                          ),
+                                        ),
+                                      )
+                                      .toList(),
+                                ),
+                              ],
+                            ],
+                          ),
+                        ),
+                      ],
+                      const SizedBox(height: 14),
                       TextField(
                         controller: _jdController,
-                        maxLines: 4,
-                        decoration: const InputDecoration(
-                          labelText: 'Target Job Description (Optional)',
+                        maxLines: 3,
+                        decoration: InputDecoration(
+                          labelText: selectedJob != null
+                              ? 'Override Job Description (Optional)'
+                              : 'Target Job Description (Optional)',
                           hintText:
-                              'Paste a job description to calculate Job Match % and Missing Skills...',
-                          border: OutlineInputBorder(),
+                              'Paste a job description to compute Job Match % and Missing Skills...',
                         ),
                       ),
-                      const SizedBox(height: 16),
+                      if (_batchQueue.isNotEmpty && _isLoading) ...[
+                        const SizedBox(height: 12),
+                        for (final item in _batchQueue)
+                          Padding(
+                            padding: const EdgeInsets.symmetric(vertical: 3),
+                            child: Row(
+                              children: [
+                                if (item.status == 'processing')
+                                  const SizedBox(
+                                    width: 14,
+                                    height: 14,
+                                    child: CircularProgressIndicator(strokeWidth: 2),
+                                  )
+                                else if (item.status == 'completed')
+                                  Icon(Icons.check_circle, size: 16, color: tokens.success)
+                                else if (item.status == 'failed')
+                                  Icon(Icons.error_outline, size: 16, color: tokens.danger)
+                                else
+                                  Icon(Icons.schedule, size: 16, color: tokens.textSecondary),
+                                const SizedBox(width: 8),
+                                Expanded(
+                                  child: Text(
+                                    item.fileName,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: const TextStyle(fontSize: 12.5),
+                                  ),
+                                ),
+                                Text(
+                                  item.status,
+                                  style: TextStyle(
+                                    fontSize: 11.5,
+                                    color: tokens.textSecondary,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                      ],
                       if (_errorMessage != null) ...[
+                        const SizedBox(height: 12),
                         Container(
                           padding: const EdgeInsets.all(12),
                           decoration: BoxDecoration(
                             color: theme.colorScheme.errorContainer,
-                            borderRadius: BorderRadius.circular(8),
+                            borderRadius: BorderRadius.circular(10),
                           ),
                           child: Text(
                             _errorMessage!,
@@ -191,268 +586,66 @@ class _AnalyzeScreenState extends State<AnalyzeScreen> {
                             ),
                           ),
                         ),
-                        const SizedBox(height: 12),
                       ],
-                      FilledButton.icon(
-                        onPressed: _isLoading ? null : _runAnalysis,
-                        icon: _isLoading
-                            ? const SizedBox(
-                                width: 18,
-                                height: 18,
-                                child: CircularProgressIndicator(strokeWidth: 2),
-                              )
-                            : const Icon(Icons.analytics),
-                        label: Text(
-                          _isLoading ? 'Analyzing...' : 'Analyze Resume',
+                      const SizedBox(height: 16),
+                      Align(
+                        alignment: Alignment.centerLeft,
+                        child: FilledButton.icon(
+                          onPressed: _isLoading ? null : _runAnalysis,
+                          icon: _isLoading
+                              ? const SizedBox(
+                                  width: 18,
+                                  height: 18,
+                                  child: CircularProgressIndicator(
+                                    strokeWidth: 2,
+                                    color: Colors.white,
+                                  ),
+                                )
+                              : const Icon(Icons.analytics),
+                          label: Text(
+                            _isLoading ? 'Analyzing...' : 'Analyze Resume',
+                          ),
                         ),
                       ),
                     ],
                   ),
                 ),
               ),
-              if (_result != null) ...[
-                const SizedBox(height: 20),
-                _AnalysisResultsView(result: _result!),
-              ],
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _AnalysisResultsView extends StatelessWidget {
-  const _AnalysisResultsView({required this.result});
-
-  final AnalysisResult result;
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Wrap(
-          spacing: 16,
-          runSpacing: 16,
-          children: [
-            _ScoreCard(
-              title: 'Resume Score',
-              score: result.resumeScore,
-              color: Colors.indigo,
-            ),
-            _ScoreCard(
-              title: 'ATS Score',
-              score: result.atsScore,
-              color: Colors.teal,
-            ),
-            if (result.jobMatch != null)
-              _ScoreCard(
-                title: 'Job Match',
-                score: result.jobMatch!.jobMatchPercentage.round(),
-                color: Colors.deepPurple,
-              ),
-          ],
-        ),
-        const SizedBox(height: 16),
-        Card(
-          child: Padding(
-            padding: const EdgeInsets.all(16),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'Predicted Domain & Candidate Info',
-                  style: theme.textTheme.titleMedium,
-                ),
-                const SizedBox(height: 8),
-                if (result.candidate.name != null ||
-                    result.candidate.email != null)
-                  Text(
-                    [
-                      if (result.candidate.name != null) result.candidate.name!,
-                      if (result.candidate.email != null)
-                        result.candidate.email!,
-                      if (result.candidate.phone != null)
-                        result.candidate.phone!,
-                    ].join(' • '),
-                  ),
-                const SizedBox(height: 8),
-                Wrap(
-                  spacing: 8,
-                  runSpacing: 8,
-                  children: result.predictedCategories
-                      .map(
-                        (c) => Chip(
-                          label: Text(
-                            '${c.category} (${(c.confidence * 100).toStringAsFixed(1)}%)',
-                          ),
-                        ),
-                      )
-                      .toList(),
-                ),
-              ],
-            ),
-          ),
-        ),
-        const SizedBox(height: 16),
-        Card(
-          child: Padding(
-            padding: const EdgeInsets.all(16),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'Detected Skills (${result.skills.length})',
-                  style: theme.textTheme.titleMedium,
-                ),
-                const SizedBox(height: 8),
-                if (result.skills.isEmpty)
-                  const Text('No skills detected.')
-                else
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: result.skills
-                        .map((s) => Chip(label: Text(s)))
-                        .toList(),
-                  ),
-                if (result.jobMatch != null &&
-                    result.jobMatch!.missingSkills.isNotEmpty) ...[
-                  const SizedBox(height: 16),
-                  Text(
-                    'Missing Skills for Job',
-                    style: theme.textTheme.titleMedium?.copyWith(
-                      color: theme.colorScheme.error,
-                    ),
-                  ),
-                  const SizedBox(height: 8),
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: result.jobMatch!.missingSkills
-                        .map(
-                          (s) => Chip(
-                            backgroundColor: theme.colorScheme.errorContainer,
-                            label: Text(s),
-                          ),
-                        )
-                        .toList(),
-                  ),
-                ],
-              ],
-            ),
-          ),
-        ),
-        const SizedBox(height: 16),
-        _FeedbackSection(
-          title: 'Strengths',
-          items: result.strengths,
-          icon: Icons.check_circle_outline,
-          iconColor: Colors.green,
-        ),
-        const SizedBox(height: 12),
-        _FeedbackSection(
-          title: 'Weaknesses',
-          items: result.weaknesses,
-          icon: Icons.warning_amber_rounded,
-          iconColor: Colors.orange,
-        ),
-        const SizedBox(height: 12),
-        _FeedbackSection(
-          title: 'Improvement Suggestions',
-          items: result.improvementSuggestions,
-          icon: Icons.lightbulb_outline,
-          iconColor: Colors.blue,
-        ),
-      ],
-    );
-  }
-}
-
-class _ScoreCard extends StatelessWidget {
-  const _ScoreCard({
-    required this.title,
-    required this.score,
-    required this.color,
-  });
-
-  final String title;
-  final int score;
-  final Color color;
-
-  @override
-  Widget build(BuildContext context) {
-    return SizedBox(
-      width: 220,
-      child: Card(
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Column(
-            children: [
-              Text(title, style: Theme.of(context).textTheme.titleMedium),
-              const SizedBox(height: 12),
-              Text(
-                '$score / 100',
-                style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                  color: color,
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
-              const SizedBox(height: 8),
-              LinearProgressIndicator(
-                value: score.clamp(0, 100) / 100,
-                color: color,
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _FeedbackSection extends StatelessWidget {
-  const _FeedbackSection({
-    required this.title,
-    required this.items,
-    required this.icon,
-    required this.iconColor,
-  });
-
-  final String title;
-  final List<String> items;
-  final IconData icon;
-  final Color iconColor;
-
-  @override
-  Widget build(BuildContext context) {
-    return Card(
-      child: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(title, style: Theme.of(context).textTheme.titleMedium),
-            const SizedBox(height: 8),
-            if (items.isEmpty)
-              const Text('None reported.')
-            else
-              ...items.map(
-                (item) => Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 4),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
+              const SizedBox(height: 20),
+              if (_result != null)
+                AnalysisResultsView(
+                  result: _result!,
+                  onExportPdf: _exportPdfReport,
+                  isExportingPdf: _isExportingPdf,
+                )
+              else
+                Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 28),
+                  child: Column(
                     children: [
-                      Icon(icon, size: 18, color: iconColor),
-                      const SizedBox(width: 8),
-                      Expanded(child: Text(item)),
+                      Icon(
+                        Icons.find_in_page_outlined,
+                        size: 46,
+                        color: tokens.accentPrimary,
+                      ),
+                      const SizedBox(height: 10),
+                      Text(
+                        'No Resumes Uploaded',
+                        style: theme.textTheme.titleMedium?.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        'Upload your first resume to get started with AI-powered analysis.',
+                        style: TextStyle(color: tokens.textSecondary),
+                        textAlign: TextAlign.center,
+                      ),
                     ],
                   ),
                 ),
-              ),
-          ],
+            ],
+          ),
         ),
       ),
     );

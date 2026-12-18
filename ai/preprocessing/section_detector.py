@@ -34,6 +34,16 @@ SECTION_KEYWORDS = {
         "work history"
     ],
 
+    "projects": [
+        "projects",
+        "personal projects",
+        "key projects",
+        "academic projects",
+        "selected projects",
+        "portfolio",
+        "project experience"
+    ],
+
     "education": [
         "education",
         "academic background",
